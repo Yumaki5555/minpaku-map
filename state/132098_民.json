@@ -1,14 +1,14 @@
 {
-  "row_count": 32,
-  "date": "20261130",
+  "row_count": 31,
+  "date": "20261201",
   "header": [
     "No",
     "施設所在地",
     "施設方書",
     "(受付・届出情報)受付年月日"
   ],
-  "source_url": "https://www.city.machida.tokyo.jp/iryo/hokenjo/kankyou/jyutaku_syukuhaku/ichiran.files/minpaku.pdf",
+  "source_url": "https://www.city.machida.tokyo.jp/iryo/hokenjo/kankyou/jyutaku_syukuhaku/ichiran.files/minpaku..pdf",
   "normalized_files": [
-    "data/町田市/民泊/整形済み/20261130_町田市_民泊_normalized.csv"
+    "data/町田市/民泊/整形済み/20261201_町田市_民泊_normalized.csv"
   ]
 }

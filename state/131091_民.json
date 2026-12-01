@@ -1,19 +1,18 @@
 {
-  "row_count": 2,
-  "date": "20261130",
+  "row_count": 306,
+  "date": "20261201",
   "header": [
     "No.",
     "届出番号",
     "届出年月日",
-    "廃止年月日",
     "所在地",
-    "住宅宿泊事業者\nの連絡先",
+    "住宅宿泊事業者の\n連絡先",
     "住宅宿泊管理業を委託する場合",
     "",
     ""
   ],
-  "source_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/003/141/minpaku_r81115.pdf",
+  "source_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/003/141/minpakuh_r81115.pdf",
   "normalized_files": [
-    "data/品川区/民泊/整形済み/20261130_品川区_民泊_normalized.csv"
+    "data/品川区/民泊/整形済み/20261201_品川区_民泊_normalized.csv"
   ]
 }
