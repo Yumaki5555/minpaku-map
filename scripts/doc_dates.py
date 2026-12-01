@@ -329,6 +329,19 @@ def document_date(path: str, fmt: str, zip_inner: list[str] | None = None) -> tu
     return None
 
 
+def document_title(path: str, fmt: str) -> str:
+    """資料の表題の部分(表の見出し行より上)の文字。PDF・Word・ページの表だけ読む。読めなければ空。
+    エクセルは、1つのファイルに「許可施設」と「廃止施設」のシートが並ぶことがあり、表題だけを取り出せないので読まない。"""
+    readers = {"pdf": _pdf_sections, "docx": _docx_sections, "html": _html_sections}
+    if fmt not in readers:
+        return ""
+    try:
+        sections = readers[fmt](path)
+    except Exception:  # noqa: BLE001
+        return ""
+    return "\n".join(t for t, is_title in sections if is_title)
+
+
 def combine_dates(found: list[tuple[str, str]]) -> tuple[str, str]:
     """複数のファイルを1つの一覧にまとめた場合は、一番古い日付を資料の日付とする(全部がその日以降の情報)。"""
     found = sorted(found)

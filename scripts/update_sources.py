@@ -38,7 +38,7 @@ from bs4 import BeautifulSoup
 urllib3.util.connection.allowed_gai_family = lambda: socket.AF_INET
 
 sys.path.insert(0, os.path.dirname(__file__))
-from doc_dates import combine_dates, document_date, name_date  # noqa: E402
+from doc_dates import combine_dates, document_date, document_title, name_date  # noqa: E402
 from extractors import (  # noqa: E402
     ExtractResult,
     extract,
@@ -91,25 +91,52 @@ def merge_split_rows(rows: list) -> list:
     return out
 
 
-def find_latest_link(row: dict) -> tuple[str, str] | None:
-    """「元HP」のページを開き、リンクの文字が「リンク文字」(正規表現)に合う最初のファイルの (URL, 形式) を返す。"""
+def link_candidates(row: dict) -> list[tuple[str, str]]:
+    """「元HP」のページを開き、リンクの文字が「リンク文字」(正規表現)に合うファイルの (URL, 形式) を、使いたい順に返す。
+    ふつうは先頭のものを使う。2番目以降は、先頭の中身が一覧ではなかったとき(skip_haishi_list)の予備。"""
     page, pattern = row.get("元HP", "").strip(), row.get("リンク文字", "").strip()
     if not page or not pattern or gather_pages(row):
-        return None  # 保健所ごとのページに分かれている資料(北海道の旅館業)は、process_row でページを順に開いて探す
+        return []  # 保健所ごとのページに分かれている資料(北海道の旅館業)は、process_row でページを順に開いて探す
     found = page_links(page, pattern)
     if not found:
         print(f"  [警告] ページ内に「{pattern}」に合うファイルが見つかりませんでした: {page}")
-        return None
+        return []
     # 同じ名前でPDFとExcelの両方がある自治体(枚方市など)は、今までと同じ形式を優先する
     prev_fmt = infer_format(row.get("文書リンク", "")) or row.get("ファイル形式", "")
     same = [x for x in found if link_format(*x) == prev_fmt]
     found = same or found
-    # 板橋区のように月ごとの一覧が並んでいる場合は、日付が一番新しいものを選ぶ
+    # 板橋区のように月ごとの一覧が並んでいる場合は、日付が新しいものから順に並べる(日付の無いものは後ろ)
     dated = [(link_date(t) or link_date(u), u, t) for u, t in found]
     if sum(1 for d, _, _ in dated if d) >= 2:
-        _, u, t = max(x for x in dated if x[0])
-        return u, link_format(u, t)
-    return found[0][0], link_format(*found[0])
+        found = [(u, t) for _, u, t in sorted((x for x in dated if x[0]), reverse=True)]
+        found += [(u, t) for d, u, t in dated if not d]
+    return [(u, link_format(u, t)) for u, t in found]
+
+
+# 一覧のはずの資料の表題が「廃止施設一覧」「届出情報(廃業)一覧」のようになっているかどうか
+HAISHI_TITLE = re.compile(r"(廃止|廃業)(施設|住宅|届出)?[)）]?\s*一覧")
+
+
+def skip_haishi_list(row: dict, path: str, url: str, fmt: str, dest_dir: str, key: str,
+                     candidates: list[tuple[str, str]]) -> tuple[str | None, str, str, str]:
+    """自治体のページから選んだ資料の中身が「廃止施設の一覧」だったら、同じページの他の候補を順に試す。
+    品川区の民泊(令和8年11月15日版)は、ページの「届出情報一覧」と「届出情報(廃止)一覧」のリンク先が入れ替わっていて、
+    一覧のつもりで廃止の1件だけの資料を読み、地図の施設が269件から1件に減ってしまった。
+    戻り値は (使う資料の保存先, URL, 形式, 注記)。使える候補が無ければ保存先は None(前回の控えを使う)。"""
+    pattern = row.get("リンク文字", "").strip()
+    if not pattern or "廃止" in pattern:
+        return path, url, fmt, ""  # 人が決めた固定のリンクや、廃止の一覧そのものを取る行は調べない
+    if not HAISHI_TITLE.search(unicodedata.normalize("NFKC", document_title(path, fmt))):
+        return path, url, fmt, ""
+    print(f"  [注意] 資料の中身が廃止施設の一覧でした(自治体のページのリンク先の取り違えの可能性): {url}")
+    for c_url, c_fmt in candidates:
+        if c_url == url:
+            continue
+        c_path = download(c_url, dest_dir, f"{key}.{c_fmt or 'bin'}")
+        if c_path and not HAISHI_TITLE.search(unicodedata.normalize("NFKC", document_title(c_path, c_fmt))):
+            print(f"  → 同じページの別のファイルの中身が一覧だったので、こちらを使います: {c_url}")
+            return c_path, c_url, c_fmt, "(ページのリンク先が廃止一覧と入れ替わっていたため、中身が一覧のファイルを使用)"
+    return None, url, fmt, ""
 
 
 def link_date(text: str) -> tuple[int, int] | None:
@@ -655,7 +682,8 @@ def process_row(row: dict) -> dict:
     ward = row["自治体名"]
     kind = row["種別"]
     # ファイル名が毎回変わる自治体向け: 自治体のページから最新のファイルを探し直す
-    latest = find_latest_link(row)
+    candidates = link_candidates(row)
+    latest = candidates[0] if candidates else None
     if latest:
         if latest[0] != row.get("文書リンク", "").strip():
             print(f"[{ward}/{kind}] 新しいファイルを見つけました: {latest[0]}")
@@ -684,7 +712,7 @@ def process_row(row: dict) -> dict:
         summary["status"] = "要確認"
         summary["detail"] = "まとめて集めるファイルの一部が見つからない(前回の控えを使用)"
         return summary
-    results, dates, path = [], [], None
+    results, dates, path, swap_note = [], [], None, ""
     for t_url, t_fmt in targets:
         if len(targets) > 1:
             print(f"[{ward}/{kind}] ダウンロード中: {t_url}")
@@ -699,9 +727,19 @@ def process_row(row: dict) -> dict:
             summary["status"] = "要確認"
             summary["detail"] = "ダウンロード失敗"
             return summary
+        if len(targets) == 1:
+            path, t_url, t_fmt, swap_note = skip_haishi_list(row, path, t_url, t_fmt, dest_dir, key, candidates)
+            if not path:
+                summary["status"] = "要確認"
+                summary["detail"] = "一覧のはずの資料の中身が廃止施設の一覧(自治体のページのリンク先の取り違えの可能性。前回の控えを使用)"
+                return summary
+            if t_url != url:
+                url = row["文書リンク"] = t_url
+                fmt = row["ファイル形式"] = t_fmt
         results.append(load_source(path, t_fmt, row, kind))
         dates.append(source_date(path, t_fmt, row))
     result = results[0] if len(results) == 1 else combine_results(results)
+    result.note += swap_note
 
     # 目黒区のように、1つのマスにタブ区切りで全部の列が入っている表を直す
     if result.header and len(result.header) == 1 and "\t" in str(result.header[0]):
