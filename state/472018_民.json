@@ -1,12 +1,12 @@
 {
   "row_count": 466,
-  "date": "20261201",
+  "date": "20261204",
   "header": [
     "No",
     "住宅の所在地"
   ],
   "source_url": "https://data.bodik.jp/dataset/2dd7ff92-853c-4780-97c4-3939c6456bdc/resource/1cfb8a1b-ea50-499f-bad7-d5e018b8901c/download/r0809minpaku.xlsx",
   "normalized_files": [
-    "data/那覇市/民泊/整形済み/20261201_那覇市_民泊_normalized.csv"
+    "data/那覇市/民泊/整形済み/20261204_那覇市_民泊_normalized.csv"
   ]
 }

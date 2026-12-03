@@ -1,6 +1,6 @@
 {
   "row_count": 1775,
-  "date": "20261201",
+  "date": "20261204",
   "header": [
     "No",
     "許可番号",
@@ -10,6 +10,6 @@
   ],
   "source_url": "https://www.pref.kanagawa.jp/documents/26256/20260930_ryokan_yamato.pdf",
   "normalized_files": [
-    "data/神奈川県/旅館業/整形済み/20261201_神奈川県_旅館業_normalized.csv"
+    "data/神奈川県/旅館業/整形済み/20261204_神奈川県_旅館業_normalized.csv"
   ]
 }

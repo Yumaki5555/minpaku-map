@@ -1,6 +1,6 @@
 {
   "row_count": 3445,
-  "date": "20261201",
+  "date": "20261204",
   "header": [
     "届出住宅の住所",
     "届出番号",
@@ -9,6 +9,6 @@
   ],
   "source_url": "https://www.city.sapporo.jp/documents/155523/minpaku_ichiran_20261130.xlsx",
   "normalized_files": [
-    "data/札幌市/民泊/整形済み/20261201_札幌市_民泊_normalized.csv"
+    "data/札幌市/民泊/整形済み/20261204_札幌市_民泊_normalized.csv"
   ]
 }

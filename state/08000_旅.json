@@ -1,6 +1,6 @@
 {
   "row_count": 1135,
-  "date": "20261201",
+  "date": "20261204",
   "header": [
     "№",
     "申請年月日",
@@ -18,7 +18,7 @@
   ],
   "source_url": "https://www.pref.ibaraki.jp/hokenfukushi/seiei/kankyo/seiei/envandani/ryokan/documents/261125_ryokangyou.xlsx",
   "normalized_files": [
-    "data/茨城県/旅館業/整形済み/20261201_茨城県_旅館業_旅館ホテル等_normalized.csv",
-    "data/茨城県/旅館業/整形済み/20261201_茨城県_旅館業_簡易宿所_normalized.csv"
+    "data/茨城県/旅館業/整形済み/20261204_茨城県_旅館業_旅館ホテル等_normalized.csv",
+    "data/茨城県/旅館業/整形済み/20261204_茨城県_旅館業_簡易宿所_normalized.csv"
   ]
 }

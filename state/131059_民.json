@@ -1,6 +1,6 @@
 {
-  "row_count": 346,
-  "date": "20261201",
+  "row_count": 348,
+  "date": "20261204",
   "header": [
     "届出番号",
     "届出年月日",
@@ -11,8 +11,8 @@
     "登録番号",
     "住宅宿泊管理業者の緊急連絡先"
   ],
-  "source_url": "https://www.city.bunkyo.lg.jp/documents/3037/itiran20261031nengappi.pdf",
+  "source_url": "https://www.city.bunkyo.lg.jp/documents/3037/itiran20261130nengappi.pdf",
   "normalized_files": [
-    "data/文京区/民泊/整形済み/20261201_文京区_民泊_normalized.csv"
+    "data/文京区/民泊/整形済み/20261204_文京区_民泊_normalized.csv"
   ]
 }
