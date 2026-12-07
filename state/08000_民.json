@@ -1,13 +1,13 @@
 {
-  "row_count": 284,
-  "date": "20261204",
+  "row_count": 285,
+  "date": "20261207",
   "header": [
     "No",
     "届出年月日",
     "届出住宅の所在地"
   ],
-  "source_url": "https://www.pref.ibaraki.jp/hokenfukushi/seiei/kankyo/seiei/minpaku/documents/20261119-2_todokedejyouhou.pdf",
+  "source_url": "https://www.pref.ibaraki.jp/hokenfukushi/seiei/kankyo/seiei/minpaku/documents/20261203_todokedejyouhou.pdf",
   "normalized_files": [
-    "data/茨城県/民泊/整形済み/20261204_茨城県_民泊_normalized.csv"
+    "data/茨城県/民泊/整形済み/20261207_茨城県_民泊_normalized.csv"
   ]
 }
