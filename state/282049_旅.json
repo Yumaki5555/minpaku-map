@@ -1,6 +1,6 @@
 {
   "row_count": 18,
-  "date": "20261207",
+  "date": "20261210",
   "header": [
     "許可番号",
     "営業者住所",
@@ -17,6 +17,6 @@
   ],
   "source_url": "https://www.nishi.or.jp/kenko/hokenjojoho/seikatsukankyo/minpaku.files/ryokann11.pdf",
   "normalized_files": [
-    "data/西宮市/旅館業/整形済み/20261207_西宮市_旅館業_normalized.csv"
+    "data/西宮市/旅館業/整形済み/20261210_西宮市_旅館業_normalized.csv"
   ]
 }

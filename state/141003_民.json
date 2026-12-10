@@ -1,13 +1,13 @@
 {
-  "row_count": 348,
-  "date": "20261207",
+  "row_count": 352,
+  "date": "20261210",
   "header": [
     "No.",
     "届出番号",
     "住宅の所在地"
   ],
-  "source_url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/seikatsu/kaiteki/20180222105955.files/0181_20261110.pdf",
+  "source_url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/seikatsu/kaiteki/20180222105955.files/0183_20261210.pdf",
   "normalized_files": [
-    "data/横浜市/民泊/整形済み/20261207_横浜市_民泊_normalized.csv"
+    "data/横浜市/民泊/整形済み/20261210_横浜市_民泊_normalized.csv"
   ]
 }

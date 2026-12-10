@@ -1,6 +1,6 @@
 {
-  "row_count": 1954,
-  "date": "20261207",
+  "row_count": 1963,
+  "date": "20261210",
   "header": [
     "①営業所名称",
     "①営業所名称２",
@@ -14,10 +14,11 @@
     "⑧営業者住所",
     "⑨営業者電話番号",
     "⑩役職",
-    "⑩代表者氏名"
+    "⑩代表者氏名",
+    "__区分"
   ],
   "source_url": "https://web.pref.hyogo.lg.jp/kf14/documents/000028_hotel_all.xlsx",
   "normalized_files": [
-    "data/兵庫県/旅館業/整形済み/20261207_兵庫県_旅館業_normalized.csv"
+    "data/兵庫県/旅館業/整形済み/20261210_兵庫県_旅館業_normalized.csv"
   ]
 }

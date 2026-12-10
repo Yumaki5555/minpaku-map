@@ -1840,6 +1840,14 @@
 "cat": "簡易宿所"
 },
 {
+"name": "VAYS東京STATIONEAST",
+"addr": "東京都中央区入船1丁目1番19号",
+"geo": "東京都中央区入船1丁目1番19号",
+"date": "2026/11/16",
+"no": "",
+"cat": "旅館・ホテル"
+},
+{
 "name": "ApartmentHotelMiyaGinzaEast",
 "addr": "東京都中央区入船1丁目5番3号",
 "geo": "東京都中央区入船1丁目5番3号",
