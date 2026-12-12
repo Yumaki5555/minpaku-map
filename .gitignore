@@ -11,3 +11,6 @@ __pycache__/
 state/*.log
 state/last_run_log.txt
 .claude/
+
+# 情報提供フォームの管理用URLの記録（手元だけ）
+報告フォーム.md

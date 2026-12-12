@@ -208,6 +208,9 @@ h3 { font-size: 22px; line-height: 1.4; margin: 0; }
 .ilist .inh { font-weight: 700; color: var(--warn); }
 .isrc { border-top: 2px solid var(--line); margin-top: 6px; padding-top: 10px; font-size: 15px; color: var(--sub); }
 .isrc a { font-weight: 700; }
+.ireport { border-top: 2px solid var(--line); margin-top: 10px; padding-top: 10px; font-size: 15px; color: var(--ink); }
+.ireport p { margin: 0 0 4px; }
+.ireport a { font-weight: 700; }
 .ctally { list-style: none; padding: 0; margin: 8px 0 0; font-size: 16px; }
 .ctally li { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
 .ctally .v { margin-left: auto; font-weight: 700; font-variant-numeric: tabular-nums; }

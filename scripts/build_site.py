@@ -33,6 +33,10 @@ DATA = os.path.join(DOCS, "data")
 HISTORY_PATH = os.path.join(DATA, "history.json")
 SITE_SRC = os.path.join(BASE_DIR, "scripts", "site")  # ページのひな形・見た目(css)・動き(js)
 SITE_URL = "https://yumaki5555.github.io/minpaku-map/"
+# 情報提供フォーム(Google フォーム)。作り直しは scripts/report_form/情報提供フォーム作成.gs、扱い方は 情報提供の扱い.md
+# url は「回答用の URL」(docs.google.com/forms/d/e/…/viewform)、facility は「対象の施設」の事前入力の番号(entry.〇〇)
+REPORT_FORM = {"url": "https://docs.google.com/forms/d/e/1FAIpQLSc6tX5M6lcCQMz8WHVm-UcFHKHtLGJxkE2W1H38Ay0i6BADqw/viewform",
+               "facility": "entry.47407931"}
 
 CATS = ["民泊", "特区民泊", "旅館・ホテル", "簡易宿所"]
 PREFS = ["東京都", "神奈川県", "埼玉県", "千葉県", "茨城県", "北海道", "宮城県", "静岡県", "愛知県", "京都府", "大阪府",
@@ -196,11 +200,7 @@ def main() -> None:
         for k, v in enumerate(groups_n):
             if v and v == sum(n) and k != (1 if code.endswith("民特") else 0 if code.endswith("民") else 2):
                 trend.KIND_OVERRIDE[code] = k
-    for n in notes:
-        if n["hit"] == 0:
-            print(f"[要確認] 情報提供メモ.csv の {n['row']} 行目は、地図の施設に見つかりませんでした(届出番号・住所を確かめてください)")
-        else:
-            print(f"情報提供メモ.csv の {n['row']} 行目 → 地図の施設 {n['hit']} 件に表示")
+    report_notes(notes)
     write_json(os.path.join(DATA, "points.json"), {"cats": CATS, "munis": munis, "mpref": muni_pref, "cities": cities,
                                                    "prefs": PREFS, "pins": pins, "updated": today})
 
@@ -258,7 +258,7 @@ def main() -> None:
     site = {"updated": today, "site": SITE_URL, "prefs": PREFS, "cats": CATS,
             "axis": [f"{x0:%Y/%m/%d}", f"{x1:%Y/%m/%d}"], "sources": sources, "cities": city_rows,
             "total_paused": trend.TOTAL_PAUSED,  # 全地域の合計のグラフを止めている理由(空なら出す)
-            "contacts": load_contacts(), "areas": load_area_codes()}
+            "contacts": load_contacts(), "areas": load_area_codes(), "report": REPORT_FORM}
 
     total = sum(t["count"] for t in table)
     page = render(site, total, today, not_found, by_source, len(munis), f"{x0:%Y/%m/%d}〜{x1:%Y/%m/%d}")
@@ -338,8 +338,46 @@ def load_notes() -> list[dict]:
         no, addr = note_key(r.get("届出番号", "")), note_key(r.get("住所", ""))
         if text and (no or addr):
             notes.append({"row": i, "no": no, "addr": addr, "text": text,
+                          "no_raw": (r.get("届出番号") or "").strip(), "addr_raw": (r.get("住所") or "").strip(),
                           "date": (r.get("書いた日") or "").strip(), "hit": 0})
     return notes
+
+
+NOTES_HEAD = "【運営者メモ（情報提供メモ.csv）】"
+
+
+def report_notes(notes: list[dict]) -> None:
+    """メモが地図のどの施設に当たったかを、画面と「最新の実行結果.txt」の先頭に書く。
+
+    当たらなかったメモは、市の一覧から施設が外れた(メモを消してよい)か、番号・住所の書き間違い。
+    「最新の実行結果.txt」は update_sources.py が毎回作り直すので、ここでは自分の段落だけを入れ替える。
+    """
+    lines = []
+    for n in notes:
+        what = " ".join(x for x in (n["no_raw"], n["addr_raw"]) if x)
+        if n["hit"]:
+            lines.append(f"  ・{n['row']}行目 {what} → 地図の{n['hit']}件に表示中")
+        else:
+            lines.append(f"  ・[要確認] {n['row']}行目 {what} → 地図の施設に見つかりません。"
+                         "市の一覧から外れた(メモを消してよい)か、番号・住所の書き間違いです。")
+    for ln in lines:
+        print(ln.strip())
+    path = os.path.join(BASE_DIR, "最新の実行結果.txt")
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as f:
+        text = f.read().split("\n")
+    if NOTES_HEAD in [t.split(" ")[0] for t in text]:  # 前回この関数が入れた段落(見出し〜次の空行)を取り除く
+        i = [t.split(" ")[0] for t in text].index(NOTES_HEAD)
+        j = text.index("", i) if "" in text[i:] else len(text) - 1
+        del text[i:j + 1]
+    if notes:
+        miss = sum(1 for n in notes if not n["hit"])
+        head = f"{NOTES_HEAD} {len(notes)}件" + (f"（うち要確認 {miss}件）" if miss else "")
+        at = 3 if len(text) > 2 and text[1].startswith("====") else 0  # 題名と区切り線のすぐ下
+        text[at:at] = [head] + lines + [""]
+    with open_retry(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(text))
 
 
 def find_note(notes: list[dict], item: list) -> dict | None:
@@ -387,7 +425,7 @@ def render(site: dict, total: int, today: str, not_found: int, by_source: dict, 
         page = f.read()
     data = json.dumps(site, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     values = {
-        "TOTAL": f"{total:,}", "TODAY": html.escape(today), "AREA": AREA, "SITE_URL": SITE_URL,
+        "TOTAL": f"{total:,}", "TODAY": html.escape(today), "AREA": AREA, "SITE_URL": SITE_URL, "REPORT_URL": html.escape(REPORT_FORM["url"] or SITE_URL + "#guide-sec"),
         "N_CITIES": f"{len(site['cities']):,}", "N_MUNIS": str(n_munis), "AXIS": html.escape(axis),
         "CSV": html.escape(trend.CSV_NAME), "METHOD": render_method(by_source, not_found, today),
         "CSS_V": copy_asset("style.css"), "JS_V": copy_asset("app.js"), "DATA": data,

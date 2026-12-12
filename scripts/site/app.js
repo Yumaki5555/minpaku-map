@@ -20,6 +20,14 @@
   const signCls = d => d > 0 ? 'up' : d < 0 ? 'down' : 'zero';
   const kic = (i, cls) => '<svg class="kic k' + i + (cls ? ' ' + cls : '') + '" aria-hidden="true"><use href="#i-cat' + i + '"/></svg>';
   const ext = '<svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg>';
+  // 情報提供フォームを、対象の施設を書き込んだ状態で開く URL(フォームが無いときは空)
+  const reportUrl = facility => {
+    const R = D.report || {};
+    if (!R.url) return '';
+    const u = new URL(R.url);
+    if (facility && R.facility) { u.searchParams.set('usp', 'pp_url'); u.searchParams.set(R.facility, facility); }
+    return u.toString();
+  };
   const srcCats = s => s.code.endsWith('民特') ? [1] : s.code.endsWith('民') ? [0] : [2, 3];
   const srcLink = s => s.page || s.doc || '';
 
@@ -895,6 +903,12 @@
           + vis.slice().sort((a, b) => a[2] - b[2] || b[5].length - a[5].length).map(p => '<section class="ipart">'
             + part(p, '<h4 class="iph">' + kic(p[2]) + esc(CATS[p[2]]) + ' ' + fmt(p[5].length) + '件' + (places.length > 1 ? '<small>' + place(p) + '</small>' : '') + '</h4>') + '</section>').join('');
       }
+      // 吹き出しだけが画像で広まっても誤解されないよう、ここにも「営業中とは限らない」と書き、知らせる入口を置く
+      const all = vis.flatMap(p => p[5]);
+      const target = all.length === 1 ? [all[0][3], all[0][1]].filter(Boolean).join(' ') : all[0][1] + '（この地点の施設 ' + all.length + '件）';
+      const rurl = reportUrl(target);
+      html += '<div class="ireport"><p>自治体の一覧に載っている施設です。<b>いま営業中とは限りません。</b></p>'
+        + (rurl ? '<a href="' + esc(rurl) + '" target="_blank" rel="noopener">この施設について知らせる（実際と違う・間違いなど）' + ext + '</a>' : '') + '</div>';
       if (others > 0) html += '<p class="inear">この点の近くに、ほかに' + fmt(others) + 'か所の点が重なっています。地図を拡大すると分かれて見えます。<br><button type="button" class="btn btn-sub btn-sm izoom">この場所を拡大する</button></p>';
       openCard(html);
       $$('.imore', body).forEach(b => b.addEventListener('click', () => { b.previousElementSibling.insertAdjacentHTML('beforeend', rest[+b.dataset.i]); b.remove(); }));
