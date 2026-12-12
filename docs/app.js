@@ -876,7 +876,9 @@
         const src = srcBy.get(P.munis[mi] + '|' + cat);
         const noLabel = ['届出番号', '認定番号', '許可番号', '許可番号'][cat], dLabel = ['届出日', '認定日', '許可日', '許可日'][cat];
         const item = it => '<li><div class="nm">' + esc(it[0] || '（施設名の記載なし）') + '</div><div class="ad">' + esc(it[1]) + '</div>'
-          + (it[3] || it[2] ? '<div class="meta">' + (it[3] ? noLabel + '：' + esc(it[3]) : '') + (it[3] && it[2] ? '　' : '') + (it[2] ? dLabel + '：' + esc(it[2]) : '') + '</div>' : '') + '</li>';
+          + (it[3] || it[2] ? '<div class="meta">' + (it[3] ? noLabel + '：' + esc(it[3]) : '') + (it[3] && it[2] ? '　' : '') + (it[2] ? dLabel + '：' + esc(it[2]) : '') + '</div>' : '')
+          // 運営者メモ(情報提供メモ.csv)。市の一覧の内容ではないので、枠で分けて出す
+          + (it[4] ? '<div class="inote"><div class="inh">寄せられた情報（運営者メモ' + (it[5] ? '・' + esc(it[5]) : '') + '）</div>' + esc(it[4]) + '</div>' : '') + '</li>';
         rest.push(items.slice(LIM).map(item).join(''));
         return head + '<ul class="ilist">' + items.slice(0, LIM).map(item).join('') + '</ul>'
           + (items.length > LIM ? '<button type="button" class="btn btn-sub btn-sm imore" data-i="' + (rest.length - 1) + '">残りの' + (items.length - LIM) + '件も表示する</button>' : '')

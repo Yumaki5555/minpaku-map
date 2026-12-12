@@ -19,6 +19,7 @@ import os
 import re
 import time
 import sys
+import unicodedata
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -133,6 +134,7 @@ def main() -> None:
     reg_by_code = {r["自治体コード"]: r for r in registry}
 
     known = known_names(reg_by_code)
+    notes = load_notes()
     cities: list[str] = []
     city_idx: dict[tuple[str, str], int] = {}  # (都道府県, 市区町村) → 番号
     # 市区町村(住所から分けたもの)ごとの数。県がまとめて公表している一覧も、住所の市区町村に分けて数える
@@ -174,7 +176,11 @@ def main() -> None:
             groups[key] = {"lat": lat, "lng": lng, "exact": exact, "cat": cat,
                            "muni": munis.index(muni), "city": ci, "items": []}
         g = groups[key]
-        g["items"].append([p["name"], p["addr"], p["date"], p.get("no", "")])
+        item = [p["name"], p["addr"], p["date"], p.get("no", "")]
+        note = find_note(notes, item)
+        if note:
+            item += [note["text"], note["date"]]  # 地図の吹き出しに「寄せられた情報」として出す
+        g["items"].append(item)
         placed[p["code"]] = placed.get(p["code"], 0) + 1
         city_m[ci][cat] += 1
 
@@ -190,6 +196,11 @@ def main() -> None:
         for k, v in enumerate(groups_n):
             if v and v == sum(n) and k != (1 if code.endswith("民特") else 0 if code.endswith("民") else 2):
                 trend.KIND_OVERRIDE[code] = k
+    for n in notes:
+        if n["hit"] == 0:
+            print(f"[要確認] 情報提供メモ.csv の {n['row']} 行目は、地図の施設に見つかりませんでした(届出番号・住所を確かめてください)")
+        else:
+            print(f"情報提供メモ.csv の {n['row']} 行目 → 地図の施設 {n['hit']} 件に表示")
     write_json(os.path.join(DATA, "points.json"), {"cats": CATS, "munis": munis, "mpref": muni_pref, "cities": cities,
                                                    "prefs": PREFS, "pins": pins, "updated": today})
 
@@ -294,6 +305,53 @@ def render_method(by_source: dict, not_found: int, today: str) -> str:
 <li>新しく加わった住所も、定期の更新で同じ方法で調べています。この判断は、今後の確認結果によって見直すことがあります。</li>
 </ul>
 </details>"""
+
+
+NOTES_PATH = os.path.join(BASE_DIR, "情報提供メモ.csv")
+
+
+def note_key(s: str) -> str:
+    """届出番号・住所を見比べやすい形にそろえる(全角・半角、空白、末尾の「号」の違いを無くす)。"""
+    s = unicodedata.normalize("NFKC", s or "")
+    return re.sub(r"号$", "", re.sub(r"\s", "", s))
+
+
+def load_notes() -> list[dict]:
+    """運営者が書く一言(情報提供メモ.csv)。届出番号・住所で施設を探し、地図の吹き出しに「寄せられた情報」として出す。
+
+    市の一覧の内容は変えない(施設は一覧どおり地図に残し、一言を添えるだけ)。
+    エクセルで「CSV(コンマ区切り)」として保存し直すと文字の形式が変わるので、どちらでも読めるようにする。
+    """
+    if not os.path.exists(NOTES_PATH):
+        return []
+    rows: list[dict] = []
+    for enc in ("utf-8-sig", "cp932"):
+        try:
+            with open(NOTES_PATH, encoding=enc, newline="") as f:
+                rows = list(csv.DictReader(f))
+            break
+        except UnicodeDecodeError:
+            continue
+    notes = []
+    for i, r in enumerate(rows, start=2):  # 1行目は見出し
+        text = (r.get("一言") or "").strip()
+        no, addr = note_key(r.get("届出番号", "")), note_key(r.get("住所", ""))
+        if text and (no or addr):
+            notes.append({"row": i, "no": no, "addr": addr, "text": text,
+                          "date": (r.get("書いた日") or "").strip(), "hit": 0})
+    return notes
+
+
+def find_note(notes: list[dict], item: list) -> dict | None:
+    """施設(施設名・住所・日付・番号)に当てはまる一言を返す。番号と住所の両方を書いた行は、両方が合うときだけ。"""
+    if not notes:
+        return None
+    no, addr = note_key(item[3]), note_key(item[1])
+    for n in notes:
+        if (not n["no"] or n["no"] == no) and (not n["addr"] or n["addr"] == addr):
+            n["hit"] += 1
+            return n
+    return None
 
 
 def load_contacts() -> list:

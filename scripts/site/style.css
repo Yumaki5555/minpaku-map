@@ -204,6 +204,8 @@ h3 { font-size: 22px; line-height: 1.4; margin: 0; }
 .ilist .nm { font-size: 18px; font-weight: 800; line-height: 1.45; }
 .ilist .ad { font-size: 16px; }
 .ilist .meta { font-size: 15px; color: var(--sub); }
+.ilist .inote { margin-top: 8px; padding: 8px 12px; border-radius: 8px; background: var(--warnbg); border-left: 4px solid #d9a441; font-size: 15px; color: var(--ink); }
+.ilist .inh { font-weight: 700; color: var(--warn); }
 .isrc { border-top: 2px solid var(--line); margin-top: 6px; padding-top: 10px; font-size: 15px; color: var(--sub); }
 .isrc a { font-weight: 700; }
 .ctally { list-style: none; padding: 0; margin: 8px 0 0; font-size: 16px; }
