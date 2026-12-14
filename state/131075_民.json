@@ -1,17 +1,17 @@
 {
-  "row_count": 2194,
-  "date": "20261210",
+  "row_count": 2179,
+  "date": "20261214",
   "header": [
     "",
     "届出住宅所在地",
     "届出年月日",
     "届出番号",
     "住宅宿泊管理業者の\n商号、名称又は氏名",
-    "住宅宿泊管理業者\nの連絡先",
+    "住宅宿泊管理業者の\n連絡先",
     "住宅宿泊管理業者の登録番号"
   ],
-  "source_url": "https://www.city.sumida.lg.jp/kenko_fukushi/eisei/kankyo_eisei/taa0200020220216.files/jj81113.pdf",
+  "source_url": "https://www.city.sumida.lg.jp/kenko_fukushi/eisei/kankyo_eisei/taa0200020220216.files/jj081214.pdf",
   "normalized_files": [
-    "data/墨田区/民泊/整形済み/20261210_墨田区_民泊_normalized.csv"
+    "data/墨田区/民泊/整形済み/20261214_墨田区_民泊_normalized.csv"
   ]
 }

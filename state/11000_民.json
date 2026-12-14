@@ -1,6 +1,6 @@
 {
   "row_count": 478,
-  "date": "20261210",
+  "date": "20261214",
   "header": [
     "番号",
     "届出年月日",
@@ -9,6 +9,6 @@
   ],
   "source_url": "https://www.pref.saitama.lg.jp/documents/131642/1130minpaku.pdf",
   "normalized_files": [
-    "data/埼玉県/民泊/整形済み/20261210_埼玉県_民泊_normalized.csv"
+    "data/埼玉県/民泊/整形済み/20261214_埼玉県_民泊_normalized.csv"
   ]
 }
