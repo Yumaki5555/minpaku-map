@@ -1,14 +1,14 @@
 {
-  "row_count": 615,
-  "date": "20261214",
+  "row_count": 613,
+  "date": "20261217",
   "header": [
     "届出番号",
     "届出日",
     "届出住宅所在地",
     "住宅に人を宿泊させる間、不在とならない旨"
   ],
-  "source_url": "https://www.city.kita.lg.jp/_res/projects/default_project/_page_/001/008/993/zyuusyuku0810.pdf",
+  "source_url": "https://www.city.kita.lg.jp/_res/projects/default_project/_page_/001/008/993/zyuusyuku0811.pdf",
   "normalized_files": [
-    "data/北区/民泊/整形済み/20261214_北区_民泊_normalized.csv"
+    "data/北区/民泊/整形済み/20261217_北区_民泊_normalized.csv"
   ]
 }

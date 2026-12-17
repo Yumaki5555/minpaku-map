@@ -1,11 +1,11 @@
 {
   "row_count": 1,
-  "date": "20261214",
+  "date": "20261217",
   "header": [
     "届出住宅の所在地"
   ],
   "source_url": "https://www.nishi.or.jp/kenko/hokenjojoho/seikatsukankyo/minpaku.files/minpaku11.pdf",
   "normalized_files": [
-    "data/西宮市/民泊/整形済み/20261214_西宮市_民泊_normalized.csv"
+    "data/西宮市/民泊/整形済み/20261217_西宮市_民泊_normalized.csv"
   ]
 }

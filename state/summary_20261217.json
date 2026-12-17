@@ -1,0 +1,1992 @@
+[
+  {
+    "自治体コード": "131016_民",
+    "自治体名": "千代田区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "57件 / 前回から変化なし / pdfplumberで60行検出",
+    "row_count": 57,
+    "normalized_path": "data/千代田区/民泊/整形済み/20261217_千代田区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/千代田区/民泊/整形済み/20261217_千代田区_民泊_normalized.csv"
+    ],
+    "source_path": "data/千代田区/民泊/元データ/20261217_r811ichiran.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131016_旅",
+    "自治体名": "千代田区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "171件 / 前回から変化なし / pdfplumberで172行検出",
+    "row_count": 171,
+    "normalized_path": "data/千代田区/旅館業/整形済み/20261217_千代田区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 151件) / data/千代田区/旅館業/整形済み/20261217_千代田区_旅館業_簡易宿所_normalized.csv (簡易宿所 20件)",
+    "normalized_paths": [
+      "data/千代田区/旅館業/整形済み/20261217_千代田区_旅館業_旅館ホテル等_normalized.csv",
+      "data/千代田区/旅館業/整形済み/20261217_千代田区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/千代田区/旅館業/元データ/20261217_r811ryokangyo.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131024_民",
+    "自治体名": "中央区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "126件 / 前回から変化なし / pdfplumberで139行検出(罫線なしページ1件はテキスト位置ベースで検出)",
+    "row_count": 126,
+    "normalized_path": "data/中央区/民泊/整形済み/20261217_中央区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/中央区/民泊/整形済み/20261217_中央区_民泊_normalized.csv"
+    ],
+    "source_path": "data/中央区/民泊/元データ/20261217_20261001minpaku.pdf",
+    "source_date": "2026/10/01"
+  },
+  {
+    "自治体コード": "131024_旅",
+    "自治体名": "中央区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "254件 / 前回から変化なし / 種別キーワード一致シートを使用: ['旅館']",
+    "row_count": 254,
+    "normalized_path": "data/中央区/旅館業/整形済み/20261217_中央区_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/中央区/旅館業/整形済み/20261217_中央区_旅館業_normalized.csv"
+    ],
+    "source_path": "data/中央区/旅館業/元データ/20261217_261130ryokan.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131032_民",
+    "自治体名": "港区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "1080件 / 前回から変化なし / pdfplumberで1118行検出",
+    "row_count": 1080,
+    "normalized_path": "data/港区/民泊/整形済み/20261217_港区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/港区/民泊/整形済み/20261217_港区_民泊_normalized.csv"
+    ],
+    "source_path": "data/港区/民泊/元データ/20261217_2026110502.pdf",
+    "source_date": "2026/10/31"
+  },
+  {
+    "自治体コード": "131032_旅",
+    "自治体名": "港区",
+    "種別": "旅館業",
+    "status": "要確認",
+    "detail": "ダウンロード失敗"
+  },
+  {
+    "自治体コード": "131041_民",
+    "自治体名": "新宿区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "4160件 / 前回から変化なし / pdfplumberで4368行検出",
+    "row_count": 4160,
+    "normalized_path": "data/新宿区/民泊/整形済み/20261217_新宿区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/新宿区/民泊/整形済み/20261217_新宿区_民泊_normalized.csv"
+    ],
+    "source_path": "data/新宿区/民泊/元データ/20261217_000454692.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131041_旅",
+    "自治体名": "新宿区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "764件 / 前回から変化なし / pdfplumberで777行検出(毎月の追加情報2件を反映: 新規+36 廃止-0)",
+    "row_count": 764,
+    "normalized_path": "data/新宿区/旅館業/整形済み/20261217_新宿区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 713件) / data/新宿区/旅館業/整形済み/20261217_新宿区_旅館業_簡易宿所_normalized.csv (簡易宿所 51件)",
+    "normalized_paths": [
+      "data/新宿区/旅館業/整形済み/20261217_新宿区_旅館業_旅館ホテル等_normalized.csv",
+      "data/新宿区/旅館業/整形済み/20261217_新宿区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/新宿区/旅館業/元データ/20261217_000452996.pdf",
+    "source_date": "2026/12/02"
+  },
+  {
+    "自治体コード": "131059_民",
+    "自治体名": "文京区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "347件 / 前回から変化なし / pdfplumberで348行検出",
+    "row_count": 347,
+    "normalized_path": "data/文京区/民泊/整形済み/20261217_文京区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/文京区/民泊/整形済み/20261217_文京区_民泊_normalized.csv"
+    ],
+    "source_path": "data/文京区/民泊/元データ/20261217_itiran20261130-2nengappi.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131059_旅",
+    "自治体名": "文京区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "68件 / 前回から変化なし / 種別キーワード一致シートを使用: ['1130_旅館業']",
+    "row_count": 68,
+    "normalized_path": "data/文京区/旅館業/整形済み/20261217_文京区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 62件) / data/文京区/旅館業/整形済み/20261217_文京区_旅館業_簡易宿所_normalized.csv (簡易宿所 6件)",
+    "normalized_paths": [
+      "data/文京区/旅館業/整形済み/20261217_文京区_旅館業_旅館ホテル等_normalized.csv",
+      "data/文京区/旅館業/整形済み/20261217_文京区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/文京区/旅館業/元データ/20261217_2611_ryokanngyou.xlsx",
+    "source_date": "2026/12/02"
+  },
+  {
+    "自治体コード": "131067_民",
+    "自治体名": "台東区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "1735件 / 前回から変化なし / pdfplumberで1793行検出",
+    "row_count": 1735,
+    "normalized_path": "data/台東区/民泊/整形済み/20261217_台東区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/台東区/民泊/整形済み/20261217_台東区_民泊_normalized.csv"
+    ],
+    "source_path": "data/台東区/民泊/元データ/20261217_20261130.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131067_旅",
+    "自治体名": "台東区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "1136件 / 前回から変化なし / encoding=cp932, sep=','(毎月の追加情報6件を反映: 新規+98 廃止-11)",
+    "row_count": 1136,
+    "normalized_path": "data/台東区/旅館業/整形済み/20261217_台東区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 938件) / data/台東区/旅館業/整形済み/20261217_台東区_旅館業_簡易宿所_normalized.csv (簡易宿所 198件)",
+    "normalized_paths": [
+      "data/台東区/旅館業/整形済み/20261217_台東区_旅館業_旅館ホテル等_normalized.csv",
+      "data/台東区/旅館業/整形済み/20261217_台東区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/台東区/旅館業/元データ/20261217_202603ryokan_all.csv",
+    "source_date": "2026/09/30"
+  },
+  {
+    "自治体コード": "131075_民",
+    "自治体名": "墨田区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "2179件 / 前回から変化なし / pdfplumberで2180行検出",
+    "row_count": 2179,
+    "normalized_path": "data/墨田区/民泊/整形済み/20261217_墨田区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/墨田区/民泊/整形済み/20261217_墨田区_民泊_normalized.csv"
+    ],
+    "source_path": "data/墨田区/民泊/元データ/20261217_jj081214.pdf",
+    "source_date": "2026/12/10"
+  },
+  {
+    "自治体コード": "131075_旅",
+    "自治体名": "墨田区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "1251件 / 前回から変化なし / 種別キーワード一致シートを使用: ['旅館業'](毎月の追加情報7件を反映: 新規+251 廃止-13)",
+    "row_count": 1251,
+    "normalized_path": "data/墨田区/旅館業/整形済み/20261217_墨田区_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/墨田区/旅館業/整形済み/20261217_墨田区_旅館業_normalized.csv"
+    ],
+    "source_path": "data/墨田区/旅館業/元データ/20261217_kk080413.xlsx",
+    "source_date": "2026/12/10"
+  },
+  {
+    "自治体コード": "131083_民",
+    "自治体名": "江東区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "51件 / 前回から変化なし / pdfplumberで54行検出",
+    "row_count": 51,
+    "normalized_path": "data/江東区/民泊/整形済み/20261217_江東区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/江東区/民泊/整形済み/20261217_江東区_民泊_normalized.csv"
+    ],
+    "source_path": "data/江東区/民泊/元データ/20261217_202611minpaku_list.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131083_旅",
+    "自治体名": "江東区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "379件 / 前回から変化なし / pdfplumberで392行検出",
+    "row_count": 379,
+    "normalized_path": "data/江東区/旅館業/整形済み/20261217_江東区_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/江東区/旅館業/整形済み/20261217_江東区_旅館業_normalized.csv"
+    ],
+    "source_path": "data/江東区/旅館業/元データ/20261217_202611_ryokan_list.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131091_民",
+    "自治体名": "品川区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "306件 / 前回から変化なし / pdfplumberで320行検出",
+    "row_count": 306,
+    "normalized_path": "data/品川区/民泊/整形済み/20261217_品川区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/品川区/民泊/整形済み/20261217_品川区_民泊_normalized.csv"
+    ],
+    "source_path": "data/品川区/民泊/元データ/20261217_minpakuh_r81115.pdf",
+    "source_date": "2026/11/15"
+  },
+  {
+    "自治体コード": "131091_旅",
+    "自治体名": "品川区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "299件 / 前回(297件)から+2件 / encoding=utf-16, sep='\\t'(毎月の追加情報16件を反映: 新規+49 廃止-0)",
+    "row_count": 299,
+    "normalized_path": "data/品川区/旅館業/整形済み/20261217_品川区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 274件) / data/品川区/旅館業/整形済み/20261217_品川区_旅館業_簡易宿所_normalized.csv (簡易宿所 25件)",
+    "normalized_paths": [
+      "data/品川区/旅館業/整形済み/20261217_品川区_旅館業_旅館ホテル等_normalized.csv",
+      "data/品川区/旅館業/整形済み/20261217_品川区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/品川区/旅館業/元データ/20261217_20251210150540_3.csv",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131105_民",
+    "自治体名": "目黒区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "26件 / 前回から変化なし / pdfplumberで27行検出",
+    "row_count": 26,
+    "normalized_path": "data/目黒区/民泊/整形済み/20261217_目黒区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/目黒区/民泊/整形済み/20261217_目黒区_民泊_normalized.csv"
+    ],
+    "source_path": "data/目黒区/民泊/元データ/20261217_minnpaku20261118.pdf",
+    "source_date": "2026/11/18"
+  },
+  {
+    "自治体コード": "131105_旅",
+    "自治体名": "目黒区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "100件 / 前回から変化なし / encoding=utf-8-sig, sep=','(毎月の追加情報9件を反映: 新規+18 廃止-2)",
+    "row_count": 100,
+    "normalized_path": "data/目黒区/旅館業/整形済み/20261217_目黒区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 96件) / data/目黒区/旅館業/整形済み/20261217_目黒区_旅館業_簡易宿所_normalized.csv (簡易宿所 4件)",
+    "normalized_paths": [
+      "data/目黒区/旅館業/整形済み/20261217_目黒区_旅館業_旅館ホテル等_normalized.csv",
+      "data/目黒区/旅館業/整形済み/20261217_目黒区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/目黒区/旅館業/元データ/20261217_131105_ryokan_20260331.csv",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131113_民",
+    "自治体名": "大田区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "262件 / 前回から変化なし / pdfplumberで272行検出",
+    "row_count": 262,
+    "normalized_path": "data/大田区/民泊/整形済み/20261217_大田区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/大田区/民泊/整形済み/20261217_大田区_民泊_normalized.csv"
+    ],
+    "source_path": "data/大田区/民泊/元データ/20261217_1117todokede.pdf",
+    "source_date": "2026/11/17"
+  },
+  {
+    "自治体コード": "131113_民特",
+    "自治体名": "大田区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "521件 / 前回から変化なし / pdfplumberで552行検出(罫線なしページ14件はテキスト位置ベースで検出)",
+    "row_count": 521,
+    "normalized_path": "data/大田区/民泊/整形済み/20261217_大田区_民泊_特区_normalized.csv",
+    "normalized_paths": [
+      "data/大田区/民泊/整形済み/20261217_大田区_民泊_特区_normalized.csv"
+    ],
+    "source_path": "data/大田区/民泊/元データ/20261217_1117nintei.pdf",
+    "source_date": "2026/11/17"
+  },
+  {
+    "自治体コード": "131113_旅",
+    "自治体名": "大田区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "194件 / 前回から変化なし / pdfplumberで208行検出(罫線なしページ6件はテキスト位置ベースで検出)",
+    "row_count": 194,
+    "normalized_path": "data/大田区/旅館業/整形済み/20261217_大田区_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/大田区/旅館業/整形済み/20261217_大田区_旅館業_normalized.csv"
+    ],
+    "source_path": "data/大田区/旅館業/元データ/20261217_1117kyoka.pdf",
+    "source_date": "2026/11/17"
+  },
+  {
+    "自治体コード": "131121_民",
+    "自治体名": "世田谷区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "573件 / 前回から変化なし / ",
+    "row_count": 573,
+    "normalized_path": "data/世田谷区/民泊/整形済み/20261217_世田谷区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/世田谷区/民泊/整形済み/20261217_世田谷区_民泊_normalized.csv"
+    ],
+    "source_path": "data/世田谷区/民泊/元データ/20261217_1130.xlsx",
+    "source_date": "2026/12/03"
+  },
+  {
+    "自治体コード": "131121_旅",
+    "自治体名": "世田谷区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "398件 / 前回から変化なし / (毎月の追加情報7件を反映: 新規+51 廃止-0)",
+    "row_count": 398,
+    "normalized_path": "data/世田谷区/旅館業/整形済み/20261217_世田谷区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 392件) / data/世田谷区/旅館業/整形済み/20261217_世田谷区_旅館業_簡易宿所_normalized.csv (簡易宿所 6件)",
+    "normalized_paths": [
+      "data/世田谷区/旅館業/整形済み/20261217_世田谷区_旅館業_旅館ホテル等_normalized.csv",
+      "data/世田谷区/旅館業/整形済み/20261217_世田谷区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/世田谷区/旅館業/元データ/20261217_ryokangyou.xlsx",
+    "source_date": "2026/11/05"
+  },
+  {
+    "自治体コード": "131130_民",
+    "自治体名": "渋谷区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "1860件 / 前回から変化なし / pdfplumberで1891行検出",
+    "row_count": 1860,
+    "normalized_path": "data/渋谷区/民泊/整形済み/20261217_渋谷区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/渋谷区/民泊/整形済み/20261217_渋谷区_民泊_normalized.csv"
+    ],
+    "source_path": "data/渋谷区/民泊/元データ/20261217_minpaku_list_minpaku.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131130_旅",
+    "自治体名": "渋谷区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "207件 / 前回から変化なし / pdfplumberで231行検出",
+    "row_count": 207,
+    "normalized_path": "data/渋谷区/旅館業/整形済み/20261217_渋谷区_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/渋谷区/旅館業/整形済み/20261217_渋谷区_旅館業_normalized.csv"
+    ],
+    "source_path": "data/渋谷区/旅館業/元データ/20261217_minpaku_list_ryokan.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131148_民",
+    "自治体名": "中野区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "505件 / 前回から変化なし / pdfplumberで523行検出",
+    "row_count": 505,
+    "normalized_path": "data/中野区/民泊/整形済み/20261217_中野区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/中野区/民泊/整形済み/20261217_中野区_民泊_normalized.csv"
+    ],
+    "source_path": "data/中野区/民泊/元データ/20261217_R8.11itirann.pdf",
+    "source_date": "2026/11/17"
+  },
+  {
+    "自治体コード": "131148_旅",
+    "自治体名": "中野区",
+    "種別": "旅館業",
+    "status": "要確認",
+    "detail": "ダウンロード失敗"
+  },
+  {
+    "自治体コード": "131156_民",
+    "自治体名": "杉並区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "446件 / 前回から変化なし / pdfplumberで459行検出",
+    "row_count": 446,
+    "normalized_path": "data/杉並区/民泊/整形済み/20261217_杉並区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/杉並区/民泊/整形済み/20261217_杉並区_民泊_normalized.csv"
+    ],
+    "source_path": "data/杉並区/民泊/元データ/20261217_todokede.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131156_旅",
+    "自治体名": "杉並区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "189件 / 前回から変化なし / pdfplumberで210行検出",
+    "row_count": 189,
+    "normalized_path": "data/杉並区/旅館業/整形済み/20261217_杉並区_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/杉並区/旅館業/整形済み/20261217_杉並区_旅館業_normalized.csv"
+    ],
+    "source_path": "data/杉並区/旅館業/元データ/20261217_ryokan.pdf",
+    "source_date": "2026/12/01"
+  },
+  {
+    "自治体コード": "131164_民",
+    "自治体名": "豊島区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "1811件 / 前回から変化なし / pdfplumberで1812行検出",
+    "row_count": 1811,
+    "normalized_path": "data/豊島区/民泊/整形済み/20261217_豊島区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/豊島区/民泊/整形済み/20261217_豊島区_民泊_normalized.csv"
+    ],
+    "source_path": "data/豊島区/民泊/元データ/20261217_todokedezumi-r80915.pdf",
+    "source_date": "2026/09/15"
+  },
+  {
+    "自治体コード": "131164_旅",
+    "自治体名": "豊島区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "1090件 / 前回(1055件)から+35件 / pdfplumberで1091行検出",
+    "row_count": 1090,
+    "normalized_path": "data/豊島区/旅館業/整形済み/20261217_豊島区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 1075件) / data/豊島区/旅館業/整形済み/20261217_豊島区_旅館業_簡易宿所_normalized.csv (簡易宿所 15件)",
+    "normalized_paths": [
+      "data/豊島区/旅館業/整形済み/20261217_豊島区_旅館業_旅館ホテル等_normalized.csv",
+      "data/豊島区/旅館業/整形済み/20261217_豊島区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/豊島区/旅館業/元データ/20261217_r81130_ryokanlist.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131172_民",
+    "自治体名": "北区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "613件 / 前回(615件)から-2件 / pdfplumberで1839行検出(2行に分かれた588件を1行にまとめた)",
+    "row_count": 613,
+    "normalized_path": "data/北区/民泊/整形済み/20261217_北区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/北区/民泊/整形済み/20261217_北区_民泊_normalized.csv"
+    ],
+    "source_path": "data/北区/民泊/元データ/20261217_zyuusyuku0811.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131172_旅",
+    "自治体名": "北区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "292件 / 前回(291件)から+1件 / pdfplumberで297行検出",
+    "row_count": 292,
+    "normalized_path": "data/北区/旅館業/整形済み/20261217_北区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 39件) / data/北区/旅館業/整形済み/20261217_北区_旅館業_簡易宿所_normalized.csv (簡易宿所 253件)",
+    "normalized_paths": [
+      "data/北区/旅館業/整形済み/20261217_北区_旅館業_旅館ホテル等_normalized.csv",
+      "data/北区/旅館業/整形済み/20261217_北区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/北区/旅館業/元データ/20261217_ryokan0811.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131181_民",
+    "自治体名": "荒川区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "8件 / 前回から変化なし / 種別キーワード一致シートを使用: ['住宅宿泊事業']",
+    "row_count": 8,
+    "normalized_path": "data/荒川区/民泊/整形済み/20261217_荒川区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/荒川区/民泊/整形済み/20261217_荒川区_民泊_normalized.csv"
+    ],
+    "source_path": "data/荒川区/民泊/元データ/20261217_r081215_jutakushukuhakujigyo.xlsx",
+    "source_date": "2026/11/06"
+  },
+  {
+    "自治体コード": "131181_旅",
+    "自治体名": "荒川区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "99件 / 前回(100件)から-1件 / 種別キーワード一致シートを使用: ['旅館業']",
+    "row_count": 99,
+    "normalized_path": "data/荒川区/旅館業/整形済み/20261217_荒川区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 70件) / data/荒川区/旅館業/整形済み/20261217_荒川区_旅館業_簡易宿所_normalized.csv (簡易宿所 29件)",
+    "normalized_paths": [
+      "data/荒川区/旅館業/整形済み/20261217_荒川区_旅館業_旅館ホテル等_normalized.csv",
+      "data/荒川区/旅館業/整形済み/20261217_荒川区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/荒川区/旅館業/元データ/20261217_r081215_ryokangyo.xlsx",
+    "source_date": "2026/12/02"
+  },
+  {
+    "自治体コード": "131199_民",
+    "自治体名": "板橋区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "427件 / 前回から変化なし / ",
+    "row_count": 427,
+    "normalized_path": "data/板橋区/民泊/整形済み/20261217_板橋区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/板橋区/民泊/整形済み/20261217_板橋区_民泊_normalized.csv"
+    ],
+    "source_path": "data/板橋区/民泊/元データ/20261217_20261130minpaku.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131199_旅",
+    "自治体名": "板橋区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "212件 / 前回から変化なし / 指定シートを使用",
+    "row_count": 212,
+    "normalized_path": "data/板橋区/旅館業/整形済み/20261217_板橋区_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/板橋区/旅館業/整形済み/20261217_板橋区_旅館業_normalized.csv"
+    ],
+    "source_path": "data/板橋区/旅館業/元データ/20261217_20261130opendate.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131202_民",
+    "自治体名": "練馬区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "112件 / 前回から変化なし / pdfplumberで120行検出",
+    "row_count": 112,
+    "normalized_path": "data/練馬区/民泊/整形済み/20261217_練馬区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/練馬区/民泊/整形済み/20261217_練馬区_民泊_normalized.csv"
+    ],
+    "source_path": "data/練馬区/民泊/元データ/20261217_20261116minpaku.pdf",
+    "source_date": "2026/11/16"
+  },
+  {
+    "自治体コード": "131202_旅",
+    "自治体名": "練馬区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "22件 / 前回から変化なし / pdfplumberで23行検出",
+    "row_count": 22,
+    "normalized_path": "data/練馬区/旅館業/整形済み/20261217_練馬区_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/練馬区/旅館業/整形済み/20261217_練馬区_旅館業_normalized.csv"
+    ],
+    "source_path": "data/練馬区/旅館業/元データ/20261217_20260814ryokan.pdf",
+    "source_date": "2026/08/14"
+  },
+  {
+    "自治体コード": "131211_民",
+    "自治体名": "足立区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "292件 / 前回(290件)から+2件 / pdfplumberで302行検出",
+    "row_count": 292,
+    "normalized_path": "data/足立区/民泊/整形済み/20261217_足立区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/足立区/民泊/整形済み/20261217_足立区_民泊_normalized.csv"
+    ],
+    "source_path": "data/足立区/民泊/元データ/20261217_jyutakusyukuhakujigyou.pdf",
+    "source_date": "2026/12/05"
+  },
+  {
+    "自治体コード": "131211_旅",
+    "自治体名": "足立区",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "131229_民",
+    "自治体名": "葛飾区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "357件 / 前回から変化なし / pdfplumberで408行検出",
+    "row_count": 357,
+    "normalized_path": "data/葛飾区/民泊/整形済み/20261217_葛飾区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/葛飾区/民泊/整形済み/20261217_葛飾区_民泊_normalized.csv"
+    ],
+    "source_path": "data/葛飾区/民泊/元データ/20261217_minpaku-8.11.pdf",
+    "source_date": "2026/12/01"
+  },
+  {
+    "自治体コード": "131229_旅",
+    "自治体名": "葛飾区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "767件 / 前回から変化なし / pdfplumberで819行検出",
+    "row_count": 767,
+    "normalized_path": "data/葛飾区/旅館業/整形済み/20261217_葛飾区_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/葛飾区/旅館業/整形済み/20261217_葛飾区_旅館業_normalized.csv"
+    ],
+    "source_path": "data/葛飾区/旅館業/元データ/20261217_ryokan-8.11.pdf",
+    "source_date": "2026/12/03"
+  },
+  {
+    "自治体コード": "131237_民",
+    "自治体名": "江戸川区",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "549件 / 前回(553件)から-4件 / ",
+    "row_count": 549,
+    "normalized_path": "data/江戸川区/民泊/整形済み/20261217_江戸川区_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/江戸川区/民泊/整形済み/20261217_江戸川区_民泊_normalized.csv"
+    ],
+    "source_path": "data/江戸川区/民泊/元データ/20261217_r0811_mimpaku_ichiran.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "131237_旅",
+    "自治体名": "江戸川区",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "151件 / 前回(146件)から+5件 / ",
+    "row_count": 151,
+    "normalized_path": "data/江戸川区/旅館業/整形済み/20261217_江戸川区_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 144件) / data/江戸川区/旅館業/整形済み/20261217_江戸川区_旅館業_簡易宿所_normalized.csv (簡易宿所 7件)",
+    "normalized_paths": [
+      "data/江戸川区/旅館業/整形済み/20261217_江戸川区_旅館業_旅館ホテル等_normalized.csv",
+      "data/江戸川区/旅館業/整形済み/20261217_江戸川区_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/江戸川区/旅館業/元データ/20261217_r0811_ryokan_ichiran.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "27000_民",
+    "自治体名": "大阪府",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "236件 / 前回から変化なし / ",
+    "row_count": 236,
+    "normalized_path": "data/大阪府/民泊/整形済み/20261217_大阪府_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/大阪府/民泊/整形済み/20261217_大阪府_民泊_normalized.csv"
+    ],
+    "source_path": "data/大阪府/民泊/元データ/20261217_jyuhaku081031.xlsx",
+    "source_date": "2026/10/31"
+  },
+  {
+    "自治体コード": "27000_民特",
+    "自治体名": "大阪府",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "139件 / 前回から変化なし / ",
+    "row_count": 139,
+    "normalized_path": "data/大阪府/民泊/整形済み/20261217_大阪府_民泊_特区_normalized.csv",
+    "normalized_paths": [
+      "data/大阪府/民泊/整形済み/20261217_大阪府_民泊_特区_normalized.csv"
+    ],
+    "source_path": "data/大阪府/民泊/元データ/20261217_tokku081031.xlsx",
+    "source_date": "2026/10/31"
+  },
+  {
+    "自治体コード": "27000_旅",
+    "自治体名": "大阪府",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "432件 / 前回から変化なし / ",
+    "row_count": 432,
+    "normalized_path": "data/大阪府/旅館業/整形済み/20261217_大阪府_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/大阪府/旅館業/整形済み/20261217_大阪府_旅館業_normalized.csv"
+    ],
+    "source_path": "data/大阪府/旅館業/元データ/20261217_ryokan081031.xlsx",
+    "source_date": "2026/10/31"
+  },
+  {
+    "自治体コード": "271004_民",
+    "自治体名": "大阪市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "2047件 / 前回(2050件)から-3件 / encoding=cp932, sep=','",
+    "row_count": 2047,
+    "normalized_path": "data/大阪市/民泊/整形済み/20261217_大阪市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/大阪市/民泊/整形済み/20261217_大阪市_民泊_normalized.csv"
+    ],
+    "source_path": "data/大阪市/民泊/元データ/20261217_20260930_shinpou.csv",
+    "source_date": "2026/09/30"
+  },
+  {
+    "自治体コード": "271004_旅",
+    "自治体名": "大阪市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "1958件 / 前回(1926件)から+32件 / encoding=cp932, sep=','",
+    "row_count": 1958,
+    "normalized_path": "data/大阪市/旅館業/整形済み/20261217_大阪市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 1397件) / data/大阪市/旅館業/整形済み/20261217_大阪市_旅館業_簡易宿所_normalized.csv (簡易宿所 561件)",
+    "normalized_paths": [
+      "data/大阪市/旅館業/整形済み/20261217_大阪市_旅館業_旅館ホテル等_normalized.csv",
+      "data/大阪市/旅館業/整形済み/20261217_大阪市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/大阪市/旅館業/元データ/20261217_20260930ryokan.csv",
+    "source_date": "2026/09/30"
+  },
+  {
+    "自治体コード": "271004_民特",
+    "自治体名": "大阪市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "9601件 / 前回(10011件)から-410件 / encoding=cp932, sep=','",
+    "row_count": 9601,
+    "normalized_path": "data/大阪市/民泊/整形済み/20261217_大阪市_民泊_特区_normalized.csv",
+    "normalized_paths": [
+      "data/大阪市/民泊/整形済み/20261217_大阪市_民泊_特区_normalized.csv"
+    ],
+    "source_path": "data/大阪市/民泊/元データ/20261217_2026093002tokku.csv",
+    "source_date": "2026/12/15"
+  },
+  {
+    "自治体コード": "271204_民",
+    "自治体名": "堺市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "37件 / 前回から変化なし / pdfplumberで38行検出",
+    "row_count": 37,
+    "normalized_path": "data/堺市/民泊/整形済み/20261217_堺市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/堺市/民泊/整形済み/20261217_堺市_民泊_normalized.csv"
+    ],
+    "source_path": "data/堺市/民泊/元データ/20261217_R8.11.30jyuuhaku.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "271204_旅",
+    "自治体名": "堺市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "76件 / 前回から変化なし / pdfplumberで80行検出",
+    "row_count": 76,
+    "normalized_path": "data/堺市/旅館業/整形済み/20261217_堺市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 61件) / data/堺市/旅館業/整形済み/20261217_堺市_旅館業_簡易宿所_normalized.csv (簡易宿所 15件)",
+    "normalized_paths": [
+      "data/堺市/旅館業/整形済み/20261217_堺市_旅館業_旅館ホテル等_normalized.csv",
+      "data/堺市/旅館業/整形済み/20261217_堺市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/堺市/旅館業/元データ/20261217_R8.11.30ryokan.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "272101_民",
+    "自治体名": "枚方市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "31件 / 前回から変化なし / 種別キーワード一致シートを使用: ['【環境】台帳一覧（住宅宿泊事業）'](毎月の追加情報2件を反映: 新規+3 廃止-0)",
+    "row_count": 31,
+    "normalized_path": "data/枚方市/民泊/整形済み/20261217_枚方市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/枚方市/民泊/整形済み/20261217_枚方市_民泊_normalized.csv"
+    ],
+    "source_path": "data/枚方市/民泊/元データ/20261217_zyuhakuall.xlsx",
+    "source_date": "2026/07/03"
+  },
+  {
+    "自治体コード": "272101_旅",
+    "自治体名": "枚方市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "18件 / 前回から変化なし / 種別キーワード一致シートを使用: ['【環境】台帳一覧（旅館）']",
+    "row_count": 18,
+    "normalized_path": "data/枚方市/旅館業/整形済み/20261217_枚方市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/枚方市/旅館業/整形済み/20261217_枚方市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/枚方市/旅館業/元データ/20261217_ryokanall.xlsx",
+    "source_date": "2026/05/08"
+  },
+  {
+    "自治体コード": "272144_民",
+    "自治体名": "八尾市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "7件 / 前回から変化なし / pdfplumberで24行検出(民泊/旅館業混在資料のため種別で絞り込み)",
+    "row_count": 7,
+    "normalized_path": "data/八尾市/民泊/整形済み/20261217_八尾市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/八尾市/民泊/整形済み/20261217_八尾市_民泊_normalized.csv"
+    ],
+    "source_path": "data/八尾市/民泊/元データ/20261217_20260131.pdf",
+    "source_date": "2026/01/31"
+  },
+  {
+    "自治体コード": "272144_旅",
+    "自治体名": "八尾市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "11件 / 前回から変化なし / pdfplumberで24行検出(民泊/旅館業混在資料のため種別で絞り込み)",
+    "row_count": 11,
+    "normalized_path": "data/八尾市/旅館業/整形済み/20261217_八尾市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 8件) / data/八尾市/旅館業/整形済み/20261217_八尾市_旅館業_簡易宿所_normalized.csv (簡易宿所 3件)",
+    "normalized_paths": [
+      "data/八尾市/旅館業/整形済み/20261217_八尾市_旅館業_旅館ホテル等_normalized.csv",
+      "data/八尾市/旅館業/整形済み/20261217_八尾市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/八尾市/旅館業/元データ/20261217_20260131.pdf",
+    "source_date": "2026/01/31"
+  },
+  {
+    "自治体コード": "272160_民",
+    "自治体名": "寝屋川市",
+    "種別": "民泊",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "272160_旅",
+    "自治体名": "寝屋川市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "26件 / 前回から変化なし / encoding=cp932, sep=','",
+    "row_count": 26,
+    "normalized_path": "data/寝屋川市/旅館業/整形済み/20261217_寝屋川市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 5件) / data/寝屋川市/旅館業/整形済み/20261217_寝屋川市_旅館業_簡易宿所_normalized.csv (簡易宿所 21件)",
+    "normalized_paths": [
+      "data/寝屋川市/旅館業/整形済み/20261217_寝屋川市_旅館業_旅館ホテル等_normalized.csv",
+      "data/寝屋川市/旅館業/整形済み/20261217_寝屋川市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/寝屋川市/旅館業/元データ/20261217_272159_ryokan_20261130.csv",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "13000_民",
+    "自治体名": "東京都(多摩)",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "532件 / 前回から変化なし / pdfplumberで545行検出",
+    "row_count": 532,
+    "normalized_path": "data/東京都(多摩)/民泊/整形済み/20261217_東京都(多摩)_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/東京都(多摩)/民泊/整形済み/20261217_東京都(多摩)_民泊_normalized.csv"
+    ],
+    "source_path": "data/東京都(多摩)/民泊/元データ/20261217_tokyo080902_todokedezyun.pdf",
+    "source_date": "2026/09/02"
+  },
+  {
+    "自治体コード": "13000_旅",
+    "自治体名": "東京都(多摩)",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "935件 / 前回から変化なし / encoding=cp932, sep=','",
+    "row_count": 935,
+    "normalized_path": "data/東京都(多摩)/旅館業/整形済み/20261217_東京都(多摩)_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 472件) / data/東京都(多摩)/旅館業/整形済み/20261217_東京都(多摩)_旅館業_簡易宿所_normalized.csv (簡易宿所 463件)",
+    "normalized_paths": [
+      "data/東京都(多摩)/旅館業/整形済み/20261217_東京都(多摩)_旅館業_旅館ホテル等_normalized.csv",
+      "data/東京都(多摩)/旅館業/整形済み/20261217_東京都(多摩)_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/東京都(多摩)/旅館業/元データ/20261217_kankyo-ryokan-1-10.csv",
+    "source_date": "2026/12/10"
+  },
+  {
+    "自治体コード": "132012_民",
+    "自治体名": "八王子市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "41件 / 前回(39件)から+2件 / pdfplumberで42行検出",
+    "row_count": 41,
+    "normalized_path": "data/八王子市/民泊/整形済み/20261217_八王子市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/八王子市/民泊/整形済み/20261217_八王子市_民泊_normalized.csv"
+    ],
+    "source_path": "data/八王子市/民泊/元データ/20261217_jutakuichiran.pdf",
+    "source_date": "2026/12/08"
+  },
+  {
+    "自治体コード": "132012_旅",
+    "自治体名": "八王子市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "132098_民",
+    "自治体名": "町田市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "31件 / 前回から変化なし / pdfplumberで32行検出",
+    "row_count": 31,
+    "normalized_path": "data/町田市/民泊/整形済み/20261217_町田市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/町田市/民泊/整形済み/20261217_町田市_民泊_normalized.csv"
+    ],
+    "source_path": "data/町田市/民泊/元データ/20261217_minpaku..pdf",
+    "source_date": "2026/11/27"
+  },
+  {
+    "自治体コード": "132098_旅",
+    "自治体名": "町田市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "14000_民",
+    "自治体名": "神奈川県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "545件 / 前回から変化なし / pdfplumberで564行検出",
+    "row_count": 545,
+    "normalized_path": "data/神奈川県/民泊/整形済み/20261217_神奈川県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/神奈川県/民泊/整形済み/20261217_神奈川県_民泊_normalized.csv"
+    ],
+    "source_path": "data/神奈川県/民泊/元データ/20261217_20260930_jyutakusyukuhakujigyou_sisetuitiran.pdf",
+    "source_date": "2026/09/30"
+  },
+  {
+    "自治体コード": "14000_旅",
+    "自治体名": "神奈川県",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "1775件 / 前回から変化なし / 8ファイルを結合(pdfplumberで1115行検出・pdfplumberで17行検出・pdfplumberで332行検出・pdfplumberで34行検出・pdfplumberで58行検出・pdfplumberで81行検出・pdfplumberで82行検出・pdfplumberで88行検出)",
+    "row_count": 1775,
+    "normalized_path": "data/神奈川県/旅館業/整形済み/20261217_神奈川県_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/神奈川県/旅館業/整形済み/20261217_神奈川県_旅館業_normalized.csv"
+    ],
+    "source_path": "data/神奈川県/旅館業/元データ/20261217_20260930_ryokan_yamato.pdf",
+    "source_date": "2026/09/30"
+  },
+  {
+    "自治体コード": "141003_民",
+    "自治体名": "横浜市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "352件 / 前回から変化なし / pdfplumberで357行検出",
+    "row_count": 352,
+    "normalized_path": "data/横浜市/民泊/整形済み/20261217_横浜市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/横浜市/民泊/整形済み/20261217_横浜市_民泊_normalized.csv"
+    ],
+    "source_path": "data/横浜市/民泊/元データ/20261217_0183_20261210.pdf",
+    "source_date": "2026/12/01"
+  },
+  {
+    "自治体コード": "141003_旅",
+    "自治体名": "横浜市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "431件 / 前回から変化なし / 17ファイルを結合(encoding=cp932, sep=','・encoding=utf-16, sep=','・encoding=utf-8-sig, sep=',')(毎月の追加情報1件を反映: 新規+4 廃止-0)",
+    "row_count": 431,
+    "normalized_path": "data/横浜市/旅館業/整形済み/20261217_横浜市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/横浜市/旅館業/整形済み/20261217_横浜市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/横浜市/旅館業/元データ/20261217_20261001ryokan.zip",
+    "source_date": "2026/11/01"
+  },
+  {
+    "自治体コード": "141305_民",
+    "自治体名": "川崎市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "192件 / 前回から変化なし / encoding=cp932, sep=','",
+    "row_count": 192,
+    "normalized_path": "data/川崎市/民泊/整形済み/20261217_川崎市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/川崎市/民泊/整形済み/20261217_川崎市_民泊_normalized.csv"
+    ],
+    "source_path": "data/川崎市/民泊/元データ/20261217_261215.csv",
+    "source_date": "2026/12/15"
+  },
+  {
+    "自治体コード": "141305_旅",
+    "自治体名": "川崎市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "114件 / 前回から変化なし / encoding=utf-8-sig, sep=','",
+    "row_count": 114,
+    "normalized_path": "data/川崎市/旅館業/整形済み/20261217_川崎市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 68件) / data/川崎市/旅館業/整形済み/20261217_川崎市_旅館業_簡易宿所_normalized.csv (簡易宿所 46件)",
+    "normalized_paths": [
+      "data/川崎市/旅館業/整形済み/20261217_川崎市_旅館業_旅館ホテル等_normalized.csv",
+      "data/川崎市/旅館業/整形済み/20261217_川崎市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/川崎市/旅館業/元データ/20261217_05ryokangyou202611.csv",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "141500_民",
+    "自治体名": "相模原市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "28件 / 前回から変化なし / pdfplumberで29行検出",
+    "row_count": 28,
+    "normalized_path": "data/相模原市/民泊/整形済み/20261217_相模原市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/相模原市/民泊/整形済み/20261217_相模原市_民泊_normalized.csv"
+    ],
+    "source_path": "data/相模原市/民泊/元データ/20261217_minpakujigyotodokede_20260731.pdf",
+    "source_date": "2026/07/31"
+  },
+  {
+    "自治体コード": "141500_旅",
+    "自治体名": "相模原市",
+    "種別": "旅館業",
+    "status": "要確認",
+    "detail": "ダウンロード失敗"
+  },
+  {
+    "自治体コード": "142018_民",
+    "自治体名": "横須賀市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "149件 / 前回から変化なし / ",
+    "row_count": 149,
+    "normalized_path": "data/横須賀市/民泊/整形済み/20261217_横須賀市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/横須賀市/民泊/整形済み/20261217_横須賀市_民泊_normalized.csv"
+    ],
+    "source_path": "data/横須賀市/民泊/元データ/20261217_minpaku_202611.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "142018_旅",
+    "自治体名": "横須賀市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "93件 / 前回から変化なし / 種別キーワード一致シートを使用: ['旅館業']",
+    "row_count": 93,
+    "normalized_path": "data/横須賀市/旅館業/整形済み/20261217_横須賀市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/横須賀市/旅館業/整形済み/20261217_横須賀市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/横須賀市/旅館業/元データ/20261217_ryokanngyou_202611.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "142051_民",
+    "自治体名": "藤沢市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "97件 / 前回から変化なし / pdfplumberで102行検出",
+    "row_count": 97,
+    "normalized_path": "data/藤沢市/民泊/整形済み/20261217_藤沢市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/藤沢市/民泊/整形済み/20261217_藤沢市_民泊_normalized.csv"
+    ],
+    "source_path": "data/藤沢市/民泊/元データ/20261217_minpakushisetuichiran11.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "142051_旅",
+    "自治体名": "藤沢市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "120件 / 前回から変化なし / pdfplumberで126行検出",
+    "row_count": 120,
+    "normalized_path": "data/藤沢市/旅館業/整形済み/20261217_藤沢市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 37件) / data/藤沢市/旅館業/整形済み/20261217_藤沢市_旅館業_簡易宿所_normalized.csv (簡易宿所 83件)",
+    "normalized_paths": [
+      "data/藤沢市/旅館業/整形済み/20261217_藤沢市_旅館業_旅館ホテル等_normalized.csv",
+      "data/藤沢市/旅館業/整形済み/20261217_藤沢市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/藤沢市/旅館業/元データ/20261217_ryokanichiran11.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "142077_民",
+    "自治体名": "茅ヶ崎市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "50件 / 前回から変化なし / encoding=cp932, sep=','(毎月の追加情報3件を反映: 新規+4 廃止-0)",
+    "row_count": 50,
+    "normalized_path": "data/茅ヶ崎市/民泊/整形済み/20261217_茅ヶ崎市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/茅ヶ崎市/民泊/整形済み/20261217_茅ヶ崎市_民泊_normalized.csv"
+    ],
+    "source_path": "data/茅ヶ崎市/民泊/元データ/20261217_minpakuall2025.csv",
+    "source_date": "2026/08/31"
+  },
+  {
+    "自治体コード": "142077_旅",
+    "自治体名": "茅ヶ崎市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "22件 / 前回から変化なし / encoding=cp932, sep=','(毎月の追加情報2件を反映: 新規+3 廃止-0)",
+    "row_count": 22,
+    "normalized_path": "data/茅ヶ崎市/旅館業/整形済み/20261217_茅ヶ崎市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 10件) / data/茅ヶ崎市/旅館業/整形済み/20261217_茅ヶ崎市_旅館業_簡易宿所_normalized.csv (簡易宿所 12件)",
+    "normalized_paths": [
+      "data/茅ヶ崎市/旅館業/整形済み/20261217_茅ヶ崎市_旅館業_旅館ホテル等_normalized.csv",
+      "data/茅ヶ崎市/旅館業/整形済み/20261217_茅ヶ崎市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/茅ヶ崎市/旅館業/元データ/20261217_ryokanall2025.csv",
+    "source_date": "2026/11/05"
+  },
+  {
+    "自治体コード": "11000_民",
+    "自治体名": "埼玉県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "478件 / 前回から変化なし / pdfplumberで479行検出",
+    "row_count": 478,
+    "normalized_path": "data/埼玉県/民泊/整形済み/20261217_埼玉県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/埼玉県/民泊/整形済み/20261217_埼玉県_民泊_normalized.csv"
+    ],
+    "source_path": "data/埼玉県/民泊/元データ/20261217_1130minpaku.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "11000_旅",
+    "自治体名": "埼玉県",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "618件 / 前回から変化なし / 13ファイルを結合(種別キーワード一致シートを使用: ['旅館'])(毎月の追加情報8件を反映: 新規+14 廃止-0)",
+    "row_count": 618,
+    "normalized_path": "data/埼玉県/旅館業/整形済み/20261217_埼玉県_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/埼玉県/旅館業/整形済み/20261217_埼玉県_旅館業_normalized.csv"
+    ],
+    "source_path": "data/埼玉県/旅館業/元データ/20261217_r7nenndo.zip",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "111007_旅",
+    "自治体名": "さいたま市",
+    "種別": "旅館業",
+    "status": "要確認",
+    "detail": "ダウンロード失敗"
+  },
+  {
+    "自治体コード": "112011_旅",
+    "自治体名": "川越市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "112224_旅",
+    "自治体名": "越谷市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "32件 / 前回から変化なし / ",
+    "row_count": 32,
+    "normalized_path": "data/越谷市/旅館業/整形済み/20261217_越谷市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 28件) / data/越谷市/旅館業/整形済み/20261217_越谷市_旅館業_簡易宿所_normalized.csv (簡易宿所 4件)",
+    "normalized_paths": [
+      "data/越谷市/旅館業/整形済み/20261217_越谷市_旅館業_旅館ホテル等_normalized.csv",
+      "data/越谷市/旅館業/整形済み/20261217_越谷市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/越谷市/旅館業/元データ/20261217_ryokangyou.xls",
+    "source_date": "2026/11/05"
+  },
+  {
+    "自治体コード": "112038_民",
+    "自治体名": "川口市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "15件 / 前回から変化なし / pdfplumberで17行検出",
+    "row_count": 15,
+    "normalized_path": "data/川口市/民泊/整形済み/20261217_川口市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/川口市/民泊/整形済み/20261217_川口市_民泊_normalized.csv"
+    ],
+    "source_path": "data/川口市/民泊/元データ/20261217_jutaku0924.pdf",
+    "source_date": "2026/09/24"
+  },
+  {
+    "自治体コード": "112038_旅",
+    "自治体名": "川口市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "68件 / 前回から変化なし / pdfplumberで66行検出(毎月の追加情報7件を反映: 新規+3 廃止-0)",
+    "row_count": 68,
+    "normalized_path": "data/川口市/旅館業/整形済み/20261217_川口市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 54件) / data/川口市/旅館業/整形済み/20261217_川口市_旅館業_簡易宿所_normalized.csv (簡易宿所 14件)",
+    "normalized_paths": [
+      "data/川口市/旅館業/整形済み/20261217_川口市_旅館業_旅館ホテル等_normalized.csv",
+      "data/川口市/旅館業/整形済み/20261217_川口市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/川口市/旅館業/元データ/20261217_ryokan2025.pdf",
+    "source_date": "2026/10/31"
+  },
+  {
+    "自治体コード": "12000_民",
+    "自治体名": "千葉県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "1272件 / 前回から変化なし / pdfplumberで1273行検出",
+    "row_count": 1272,
+    "normalized_path": "data/千葉県/民泊/整形済み/20261217_千葉県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/千葉県/民泊/整形済み/20261217_千葉県_民泊_normalized.csv"
+    ],
+    "source_path": "data/千葉県/民泊/元データ/20261217_itiran0930.pdf",
+    "source_date": "2026/09/30"
+  },
+  {
+    "自治体コード": "12000_旅",
+    "自治体名": "千葉県",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "海外から取得できないため前回の控えを使用"
+  },
+  {
+    "自治体コード": "121002_旅",
+    "自治体名": "千葉市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "179件 / 前回から変化なし / 種別キーワード一致シートを使用: ['旅館'](毎月の追加情報0件を反映: 新規+0 廃止-0)",
+    "row_count": 179,
+    "normalized_path": "data/千葉市/旅館業/整形済み/20261217_千葉市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 139件) / data/千葉市/旅館業/整形済み/20261217_千葉市_旅館業_簡易宿所_normalized.csv (簡易宿所 40件)",
+    "normalized_paths": [
+      "data/千葉市/旅館業/整形済み/20261217_千葉市_旅館業_旅館ホテル等_normalized.csv",
+      "data/千葉市/旅館業/整形済み/20261217_千葉市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/千葉市/旅館業/元データ/20261217_r8-2ryokan.xlsx",
+    "source_date": "2026/10/08"
+  },
+  {
+    "自治体コード": "122041_旅",
+    "自治体名": "船橋市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "84件 / 前回から変化なし / encoding=utf-8-sig, sep=','",
+    "row_count": 84,
+    "normalized_path": "data/船橋市/旅館業/整形済み/20261217_船橋市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/船橋市/旅館業/整形済み/20261217_船橋市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/船橋市/旅館業/元データ/20261217_rykannroichiranall.csv",
+    "source_date": "2026/11/18"
+  },
+  {
+    "自治体コード": "122173_旅",
+    "自治体名": "柏市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "08000_民",
+    "自治体名": "茨城県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "285件 / 前回から変化なし / pdfplumberで295行検出",
+    "row_count": 285,
+    "normalized_path": "data/茨城県/民泊/整形済み/20261217_茨城県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/茨城県/民泊/整形済み/20261217_茨城県_民泊_normalized.csv"
+    ],
+    "source_path": "data/茨城県/民泊/元データ/20261217_20261203_todokedejyouhou.pdf",
+    "source_date": "2026/12/03"
+  },
+  {
+    "自治体コード": "08000_旅",
+    "自治体名": "茨城県",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "1135件 / 前回から変化なし / 種別キーワード一致シートを使用: ['261125_旅館業']",
+    "row_count": 1135,
+    "normalized_path": "data/茨城県/旅館業/整形済み/20261217_茨城県_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 814件) / data/茨城県/旅館業/整形済み/20261217_茨城県_旅館業_簡易宿所_normalized.csv (簡易宿所 321件)",
+    "normalized_paths": [
+      "data/茨城県/旅館業/整形済み/20261217_茨城県_旅館業_旅館ホテル等_normalized.csv",
+      "data/茨城県/旅館業/整形済み/20261217_茨城県_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/茨城県/旅館業/元データ/20261217_261125_ryokangyou.xlsx",
+    "source_date": "2026/11/25"
+  },
+  {
+    "自治体コード": "082015_旅",
+    "自治体名": "水戸市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "96件 / 前回から変化なし / 種別キーワード一致シートを使用: ['施設一覧（旅館業）（令和８年11月２日現在）']",
+    "row_count": 96,
+    "normalized_path": "data/水戸市/旅館業/整形済み/20261217_水戸市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/水戸市/旅館業/整形済み/20261217_水戸市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/水戸市/旅館業/元データ/20261217_75027.xlsx",
+    "source_date": "2026/11/02"
+  },
+  {
+    "自治体コード": "01000_民",
+    "自治体名": "北海道",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "1573件 / 前回から変化なし / pdfplumberで1617行検出",
+    "row_count": 1573,
+    "normalized_path": "data/北海道/民泊/整形済み/20261217_北海道_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/北海道/民泊/整形済み/20261217_北海道_民泊_normalized.csv"
+    ],
+    "source_path": "data/北海道/民泊/元データ/20261217_R8.11.16届出住宅一覧.pdf",
+    "source_date": "2026/11/16"
+  },
+  {
+    "自治体コード": "01000_旅",
+    "自治体名": "北海道",
+    "種別": "旅館業",
+    "status": "要確認",
+    "detail": "まとめて集めるファイルの一部が見つからない(前回の控えを使用)"
+  },
+  {
+    "自治体コード": "011002_民",
+    "自治体名": "札幌市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "3445件 / 前回から変化なし / ",
+    "row_count": 3445,
+    "normalized_path": "data/札幌市/民泊/整形済み/20261217_札幌市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/札幌市/民泊/整形済み/20261217_札幌市_民泊_normalized.csv"
+    ],
+    "source_path": "data/札幌市/民泊/元データ/20261217_minpaku_ichiran_20261130.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "011002_旅",
+    "自治体名": "札幌市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "716件 / 前回から変化なし / 種別キーワード一致シートを使用: ['旅館一覧']",
+    "row_count": 716,
+    "normalized_path": "data/札幌市/旅館業/整形済み/20261217_札幌市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 644件) / data/札幌市/旅館業/整形済み/20261217_札幌市_旅館業_簡易宿所_normalized.csv (簡易宿所 72件)",
+    "normalized_paths": [
+      "data/札幌市/旅館業/整形済み/20261217_札幌市_旅館業_旅館ホテル等_normalized.csv",
+      "data/札幌市/旅館業/整形済み/20261217_札幌市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/札幌市/旅館業/元データ/20261217_sapporo-eigyoshisetsu-ryokan-r81130.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "012025_旅",
+    "自治体名": "函館市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "352件 / 前回から変化なし / encoding=cp932, sep=','",
+    "row_count": 352,
+    "normalized_path": "data/函館市/旅館業/整形済み/20261217_函館市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 154件) / data/函館市/旅館業/整形済み/20261217_函館市_旅館業_簡易宿所_normalized.csv (簡易宿所 198件)",
+    "normalized_paths": [
+      "data/函館市/旅館業/整形済み/20261217_函館市_旅館業_旅館ホテル等_normalized.csv",
+      "data/函館市/旅館業/整形済み/20261217_函館市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/函館市/旅館業/元データ/20261217_R81130ryokangyou.csv",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "012033_旅",
+    "自治体名": "小樽市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "285件 / 前回から変化なし / ",
+    "row_count": 285,
+    "normalized_path": "data/小樽市/旅館業/整形済み/20261217_小樽市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 57件) / data/小樽市/旅館業/整形済み/20261217_小樽市_旅館業_簡易宿所_normalized.csv (簡易宿所 228件)",
+    "normalized_paths": [
+      "data/小樽市/旅館業/整形済み/20261217_小樽市_旅館業_旅館ホテル等_normalized.csv",
+      "data/小樽市/旅館業/整形済み/20261217_小樽市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/小樽市/旅館業/元データ/20261217_R8-11.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "012041_旅",
+    "自治体名": "旭川市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "285件 / 前回(274件)から+11件 / encoding=utf-8-sig, sep=','",
+    "row_count": 285,
+    "normalized_path": "data/旭川市/旅館業/整形済み/20261217_旭川市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 231件) / data/旭川市/旅館業/整形済み/20261217_旭川市_旅館業_簡易宿所_normalized.csv (簡易宿所 54件)",
+    "normalized_paths": [
+      "data/旭川市/旅館業/整形済み/20261217_旭川市_旅館業_旅館ホテル等_normalized.csv",
+      "data/旭川市/旅館業/整形済み/20261217_旭川市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/旭川市/旅館業/元データ/20261217_012041_04ryokan_list.csv",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "23000_民",
+    "自治体名": "愛知県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "233件 / 前回(225件)から+8件 / encoding=cp932, sep=','",
+    "row_count": 233,
+    "normalized_path": "data/愛知県/民泊/整形済み/20261217_愛知県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/愛知県/民泊/整形済み/20261217_愛知県_民泊_normalized.csv"
+    ],
+    "source_path": "data/愛知県/民泊/元データ/20261217_638889.csv",
+    "source_date": "2026/12/15"
+  },
+  {
+    "自治体コード": "23000_旅",
+    "自治体名": "愛知県",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "752件 / 前回(749件)から+3件 / encoding=cp932, sep=','(毎月の追加情報7件を反映: 新規+35 廃止-0)",
+    "row_count": 752,
+    "normalized_path": "data/愛知県/旅館業/整形済み/20261217_愛知県_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 668件) / data/愛知県/旅館業/整形済み/20261217_愛知県_旅館業_簡易宿所_normalized.csv (簡易宿所 84件)",
+    "normalized_paths": [
+      "data/愛知県/旅館業/整形済み/20261217_愛知県_旅館業_旅館ホテル等_normalized.csv",
+      "data/愛知県/旅館業/整形済み/20261217_愛知県_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/愛知県/旅館業/元データ/20261217_623598.csv",
+    "source_date": "2026/12/15"
+  },
+  {
+    "自治体コード": "231002_民",
+    "自治体名": "名古屋市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "853件 / 前回から変化なし / ",
+    "row_count": 853,
+    "normalized_path": "data/名古屋市/民泊/整形済み/20261217_名古屋市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/名古屋市/民泊/整形済み/20261217_名古屋市_民泊_normalized.csv"
+    ],
+    "source_path": "data/名古屋市/民泊/元データ/20261217_jutaku_r081130.xls",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "231002_旅",
+    "自治体名": "名古屋市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "959件 / 前回(958件)から+1件 / 種別キーワード一致シートを使用: ['旅館業施設一覧']",
+    "row_count": 959,
+    "normalized_path": "data/名古屋市/旅館業/整形済み/20261217_名古屋市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/名古屋市/旅館業/整形済み/20261217_名古屋市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/名古屋市/旅館業/元データ/20261217_ryokan_r081130ver2.xls",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "232017_民",
+    "自治体名": "豊橋市",
+    "種別": "民泊",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "232017_旅",
+    "自治体名": "豊橋市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "232025_旅",
+    "自治体名": "岡崎市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "232033_民",
+    "自治体名": "一宮市",
+    "種別": "民泊",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "232033_旅",
+    "自治体名": "一宮市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "24件 / 前回から変化なし / encoding=cp932, sep=','",
+    "row_count": 24,
+    "normalized_path": "data/一宮市/旅館業/整形済み/20261217_一宮市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/一宮市/旅館業/整形済み/20261217_一宮市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/一宮市/旅館業/元データ/20261217_2025ryokangyouitiran.csv",
+    "source_date": "2026/05/12"
+  },
+  {
+    "自治体コード": "232114_旅",
+    "自治体名": "豊田市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "88件 / 前回から変化なし / 種別キーワード一致シートを使用: ['オープンデータ_旅館業']",
+    "row_count": 88,
+    "normalized_path": "data/豊田市/旅館業/整形済み/20261217_豊田市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 66件) / data/豊田市/旅館業/整形済み/20261217_豊田市_旅館業_簡易宿所_normalized.csv (簡易宿所 22件)",
+    "normalized_paths": [
+      "data/豊田市/旅館業/整形済み/20261217_豊田市_旅館業_旅館ホテル等_normalized.csv",
+      "data/豊田市/旅館業/整形済み/20261217_豊田市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/豊田市/旅館業/元データ/20261217__202611.xlsx",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "28000_民",
+    "自治体名": "兵庫県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "115件 / 前回から変化なし / pdfplumberで116行検出",
+    "row_count": 115,
+    "normalized_path": "data/兵庫県/民泊/整形済み/20261217_兵庫県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/兵庫県/民泊/整形済み/20261217_兵庫県_民泊_normalized.csv"
+    ],
+    "source_path": "data/兵庫県/民泊/元データ/20261217_1-1todokeder081104.pdf",
+    "source_date": "2026/11/04"
+  },
+  {
+    "自治体コード": "28000_旅",
+    "自治体名": "兵庫県",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "1963件 / 前回から変化なし / 種別キーワード一致シートを使用: ['旅館']",
+    "row_count": 1963,
+    "normalized_path": "data/兵庫県/旅館業/整形済み/20261217_兵庫県_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/兵庫県/旅館業/整形済み/20261217_兵庫県_旅館業_normalized.csv"
+    ],
+    "source_path": "data/兵庫県/旅館業/元データ/20261217_000028_hotel_all.xlsx",
+    "source_date": "2026/12/02"
+  },
+  {
+    "自治体コード": "281000_民",
+    "自治体名": "神戸市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "208件 / 前回から変化なし / encoding=cp932, sep=','",
+    "row_count": 208,
+    "normalized_path": "data/神戸市/民泊/整形済み/20261217_神戸市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/神戸市/民泊/整形済み/20261217_神戸市_民泊_normalized.csv"
+    ],
+    "source_path": "data/神戸市/民泊/元データ/20261217_20261204.csv",
+    "source_date": "2026/12/04"
+  },
+  {
+    "自治体コード": "281000_旅",
+    "自治体名": "神戸市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "336件 / 前回から変化なし / encoding=utf-16, sep=','(毎月の追加情報4件を反映: 新規+5 廃止-0)",
+    "row_count": 336,
+    "normalized_path": "data/神戸市/旅館業/整形済み/20261217_神戸市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 283件) / data/神戸市/旅館業/整形済み/20261217_神戸市_旅館業_簡易宿所_normalized.csv (簡易宿所 53件)",
+    "normalized_paths": [
+      "data/神戸市/旅館業/整形済み/20261217_神戸市_旅館業_旅館ホテル等_normalized.csv",
+      "data/神戸市/旅館業/整形済み/20261217_神戸市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/神戸市/旅館業/元データ/20261217_r7_ryokan.csv",
+    "source_date": "2026/08/31"
+  },
+  {
+    "自治体コード": "282014_民",
+    "自治体名": "姫路市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "18件 / 前回から変化なし / ページの表を読み取り",
+    "row_count": 18,
+    "normalized_path": "data/姫路市/民泊/整形済み/20261217_姫路市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/姫路市/民泊/整形済み/20261217_姫路市_民泊_normalized.csv"
+    ],
+    "source_path": "data/姫路市/民泊/元データ/20261217_0000007634.html",
+    "source_date": "2026/11/06"
+  },
+  {
+    "自治体コード": "282014_旅",
+    "自治体名": "姫路市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "282022_民",
+    "自治体名": "尼崎市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "9件 / 前回から変化なし / encoding=cp932, sep=','",
+    "row_count": 9,
+    "normalized_path": "data/尼崎市/民泊/整形済み/20261217_尼崎市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/尼崎市/民泊/整形済み/20261217_尼崎市_民泊_normalized.csv"
+    ],
+    "source_path": "data/尼崎市/民泊/元データ/20261217_jutakuR80930.csv",
+    "source_date": "2026/09/30"
+  },
+  {
+    "自治体コード": "282022_旅",
+    "自治体名": "尼崎市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "35件 / 前回から変化なし / encoding=utf-8-sig, sep=','",
+    "row_count": 35,
+    "normalized_path": "data/尼崎市/旅館業/整形済み/20261217_尼崎市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/尼崎市/旅館業/整形済み/20261217_尼崎市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/尼崎市/旅館業/元データ/20261217_ryokanR80930.csv",
+    "source_date": "2026/09/30"
+  },
+  {
+    "自治体コード": "282031_民",
+    "自治体名": "明石市",
+    "種別": "民泊",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "282031_旅",
+    "自治体名": "明石市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "282049_民",
+    "自治体名": "西宮市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "1件 / 前回から変化なし / pdfplumberで2行検出",
+    "row_count": 1,
+    "normalized_path": "data/西宮市/民泊/整形済み/20261217_西宮市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/西宮市/民泊/整形済み/20261217_西宮市_民泊_normalized.csv"
+    ],
+    "source_path": "data/西宮市/民泊/元データ/20261217_minpaku11.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "282049_旅",
+    "自治体名": "西宮市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "18件 / 前回から変化なし / pdfplumberで19行検出",
+    "row_count": 18,
+    "normalized_path": "data/西宮市/旅館業/整形済み/20261217_西宮市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/西宮市/旅館業/整形済み/20261217_西宮市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/西宮市/旅館業/元データ/20261217_ryokann11.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "40000_民",
+    "自治体名": "福岡県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "1953件 / 前回から変化なし / pdfplumberで1978行検出",
+    "row_count": 1953,
+    "normalized_path": "data/福岡県/民泊/整形済み/20261217_福岡県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/福岡県/民泊/整形済み/20261217_福岡県_民泊_normalized.csv"
+    ],
+    "source_path": "data/福岡県/民泊/元データ/20261217_849939_63126564_misc.pdf",
+    "source_date": "2026/10/29"
+  },
+  {
+    "自治体コード": "40000_旅",
+    "自治体名": "福岡県",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "726件 / 前回(718件)から+8件 / 9ファイルを結合(指定シートを使用)(毎月の追加情報1件を反映: 新規+51 廃止-0)",
+    "row_count": 726,
+    "normalized_path": "data/福岡県/旅館業/整形済み/20261217_福岡県_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 398件) / data/福岡県/旅館業/整形済み/20261217_福岡県_旅館業_簡易宿所_normalized.csv (簡易宿所 328件)",
+    "normalized_paths": [
+      "data/福岡県/旅館業/整形済み/20261217_福岡県_旅館業_旅館ホテル等_normalized.csv",
+      "data/福岡県/旅館業/整形済み/20261217_福岡県_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/福岡県/旅館業/元データ/20261217_858247_63185533_misc.xlsx",
+    "source_date": "2026/12/11"
+  },
+  {
+    "自治体コード": "401005_民特",
+    "自治体名": "北九州市",
+    "種別": "民泊",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "401005_旅",
+    "自治体名": "北九州市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "177件 / 前回から変化なし / encoding=cp932, sep=','",
+    "row_count": 177,
+    "normalized_path": "data/北九州市/旅館業/整形済み/20261217_北九州市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/北九州市/旅館業/整形済み/20261217_北九州市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/北九州市/旅館業/元データ/20261217_401005_ryokangyoshisetsuichiran_20260331.csv",
+    "source_date": "2026/03/31"
+  },
+  {
+    "自治体コード": "401307_旅",
+    "自治体名": "福岡市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "1434件 / 前回から変化なし / ",
+    "row_count": 1434,
+    "normalized_path": "data/福岡市/旅館業/整形済み/20261217_福岡市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/福岡市/旅館業/整形済み/20261217_福岡市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/福岡市/旅館業/元データ/20261217_ryokanR8.9Excel.xls",
+    "source_date": "2026/09/30"
+  },
+  {
+    "自治体コード": "402036_旅",
+    "自治体名": "久留米市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "04000_民",
+    "自治体名": "宮城県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "85件 / 前回から変化なし / pdfplumberで86行検出",
+    "row_count": 85,
+    "normalized_path": "data/宮城県/民泊/整形済み/20261217_宮城県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/宮城県/民泊/整形済み/20261217_宮城県_民泊_normalized.csv"
+    ],
+    "source_path": "data/宮城県/民泊/元データ/20261217_1029ichiran.pdf",
+    "source_date": "2026/03/19"
+  },
+  {
+    "自治体コード": "04000_旅",
+    "自治体名": "宮城県",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "041009_民",
+    "自治体名": "仙台市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "74件 / 前回から変化なし / pdfplumberで75行検出",
+    "row_count": 74,
+    "normalized_path": "data/仙台市/民泊/整形済み/20261217_仙台市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/仙台市/民泊/整形済み/20261217_仙台市_民泊_normalized.csv"
+    ],
+    "source_path": "data/仙台市/民泊/元データ/20261217_r810.pdf",
+    "source_date": "2026/10/31"
+  },
+  {
+    "自治体コード": "041009_旅",
+    "自治体名": "仙台市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "246件 / 前回から変化なし / 1ファイルを結合(指定シートを使用)(毎月の追加情報8件を反映: 新規+23 廃止-0)",
+    "row_count": 246,
+    "normalized_path": "data/仙台市/旅館業/整形済み/20261217_仙台市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 227件) / data/仙台市/旅館業/整形済み/20261217_仙台市_旅館業_簡易宿所_normalized.csv (簡易宿所 19件)",
+    "normalized_paths": [
+      "data/仙台市/旅館業/整形済み/20261217_仙台市_旅館業_旅館ホテル等_normalized.csv",
+      "data/仙台市/旅館業/整形済み/20261217_仙台市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/仙台市/旅館業/元データ/20261217_260331.zip",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "22000_民",
+    "自治体名": "静岡県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "615件 / 前回から変化なし / encoding=cp932, sep=','",
+    "row_count": 615,
+    "normalized_path": "data/静岡県/民泊/整形済み/20261217_静岡県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/静岡県/民泊/整形済み/20261217_静岡県_民泊_normalized.csv"
+    ],
+    "source_path": "data/静岡県/民泊/元データ/20261217_（民泊）届出住宅一覧_202609末時点.csv",
+    "source_date": "2026/09/30"
+  },
+  {
+    "自治体コード": "22000_旅",
+    "自治体名": "静岡県",
+    "種別": "旅館業",
+    "status": "要確認",
+    "detail": "ダウンロード失敗"
+  },
+  {
+    "自治体コード": "221007_旅",
+    "自治体名": "静岡市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "270件 / 前回から変化なし / encoding=utf-8-sig, sep=','(毎月の追加情報6件を反映: 新規+15 廃止-0)",
+    "row_count": 270,
+    "normalized_path": "data/静岡市/旅館業/整形済み/20261217_静岡市_旅館業_normalized.csv",
+    "normalized_paths": [
+      "data/静岡市/旅館業/整形済み/20261217_静岡市_旅館業_normalized.csv"
+    ],
+    "source_path": "data/静岡市/旅館業/元データ/20261217_旅館業許可全施設（R8.3.31現在）.csv",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "221309_旅",
+    "自治体名": "浜松市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "249件 / 前回から変化なし / encoding=cp932, sep=','",
+    "row_count": 249,
+    "normalized_path": "data/浜松市/旅館業/整形済み/20261217_浜松市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 170件) / data/浜松市/旅館業/整形済み/20261217_浜松市_旅館業_簡易宿所_normalized.csv (簡易宿所 79件)",
+    "normalized_paths": [
+      "data/浜松市/旅館業/整形済み/20261217_浜松市_旅館業_旅館ホテル等_normalized.csv",
+      "data/浜松市/旅館業/整形済み/20261217_浜松市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/浜松市/旅館業/元データ/20261217_ryokangyoudaityou.csv",
+    "source_date": "2026/11/11"
+  },
+  {
+    "自治体コード": "26000_民",
+    "自治体名": "京都府",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "129件 / 前回(128件)から+1件 / pdfplumberで131行検出",
+    "row_count": 129,
+    "normalized_path": "data/京都府/民泊/整形済み/20261217_京都府_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/京都府/民泊/整形済み/20261217_京都府_民泊_normalized.csv"
+    ],
+    "source_path": "data/京都府/民泊/元データ/20261217_jyusyuku261215.pdf",
+    "source_date": "2026/12/15"
+  },
+  {
+    "自治体コード": "26000_旅",
+    "自治体名": "京都府",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "1075件 / 前回から変化なし / pdfplumberで1031行検出(毎月の追加情報19件を反映: 新規+59 廃止-0)",
+    "row_count": 1075,
+    "normalized_path": "data/京都府/旅館業/整形済み/20261217_京都府_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 327件) / data/京都府/旅館業/整形済み/20261217_京都府_旅館業_簡易宿所_normalized.csv (簡易宿所 748件)",
+    "normalized_paths": [
+      "data/京都府/旅館業/整形済み/20261217_京都府_旅館業_旅館ホテル等_normalized.csv",
+      "data/京都府/旅館業/整形済み/20261217_京都府_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/京都府/旅館業/元データ/20261217_ryokanr70331.pdf",
+    "source_date": "2026/10/01"
+  },
+  {
+    "自治体コード": "261009_民",
+    "自治体名": "京都市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "1403件 / 前回から変化なし / pdfplumberで1468行検出",
+    "row_count": 1403,
+    "normalized_path": "data/京都市/民泊/整形済み/20261217_京都市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/京都市/民泊/整形済み/20261217_京都市_民泊_normalized.csv"
+    ],
+    "source_path": "data/京都市/民泊/元データ/20261217_081031todokedeichiran.pdf",
+    "source_date": "2026/10/31"
+  },
+  {
+    "自治体コード": "261009_旅",
+    "自治体名": "京都市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "3924件 / 前回から変化なし / pdfplumberで4357行検出(旅館業の種別!=施設外玄関帳場 で絞り込み)",
+    "row_count": 3924,
+    "normalized_path": "data/京都市/旅館業/整形済み/20261217_京都市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 642件) / data/京都市/旅館業/整形済み/20261217_京都市_旅館業_簡易宿所_normalized.csv (簡易宿所 3282件)",
+    "normalized_paths": [
+      "data/京都市/旅館業/整形済み/20261217_京都市_旅館業_旅館ホテル等_normalized.csv",
+      "data/京都市/旅館業/整形済み/20261217_京都市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/京都市/旅館業/元データ/20261217_20261031itiran_jpn.pdf",
+    "source_date": "2026/10/31"
+  },
+  {
+    "自治体コード": "34000_民",
+    "自治体名": "広島県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "256件 / 前回から変化なし / pdfplumberで257行検出",
+    "row_count": 256,
+    "normalized_path": "data/広島県/民泊/整形済み/20261217_広島県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/広島県/民泊/整形済み/20261217_広島県_民泊_normalized.csv"
+    ],
+    "source_path": "data/広島県/民泊/元データ/20261217_691808.pdf",
+    "source_date": "2026/12/08"
+  },
+  {
+    "自治体コード": "34000_旅",
+    "自治体名": "広島県",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "341002_民",
+    "自治体名": "広島市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "380件 / 前回(327件)から+53件 / pdfplumberで388行検出",
+    "row_count": 380,
+    "normalized_path": "data/広島市/民泊/整形済み/20261217_広島市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/広島市/民泊/整形済み/20261217_広島市_民泊_normalized.csv"
+    ],
+    "source_path": "data/広島市/民泊/元データ/20261217_0811.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "341002_旅",
+    "自治体名": "広島市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "523件 / 前回から変化なし / pdfplumberで538行検出",
+    "row_count": 523,
+    "normalized_path": "data/広島市/旅館業/整形済み/20261217_広島市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 374件) / data/広島市/旅館業/整形済み/20261217_広島市_旅館業_簡易宿所_normalized.csv (簡易宿所 149件)",
+    "normalized_paths": [
+      "data/広島市/旅館業/整形済み/20261217_広島市_旅館業_旅館ホテル等_normalized.csv",
+      "data/広島市/旅館業/整形済み/20261217_広島市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/広島市/旅館業/元データ/20261217_r811.pdf",
+    "source_date": "2026/11/30"
+  },
+  {
+    "自治体コード": "342025_旅",
+    "自治体名": "呉市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "342076_旅",
+    "自治体名": "福山市",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "47000_民",
+    "自治体名": "沖縄県",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "1168件 / 前回から変化なし / pdfplumberで1185行検出",
+    "row_count": 1168,
+    "normalized_path": "data/沖縄県/民泊/整形済み/20261217_沖縄県_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/沖縄県/民泊/整形済み/20261217_沖縄県_民泊_normalized.csv"
+    ],
+    "source_path": "data/沖縄県/民泊/元データ/20261217_r8jigyousya.pdf",
+    "source_date": "2026/03/31"
+  },
+  {
+    "自治体コード": "47000_旅",
+    "自治体名": "沖縄県",
+    "種別": "旅館業",
+    "status": "対象外",
+    "detail": "文書リンクが直接ファイルではないため今回はスキップ(手動確認が必要)"
+  },
+  {
+    "自治体コード": "472018_民",
+    "自治体名": "那覇市",
+    "種別": "民泊",
+    "status": "OK",
+    "detail": "466件 / 前回から変化なし / 種別キーワード一致シートを使用: ['住宅宿泊事業 ']",
+    "row_count": 466,
+    "normalized_path": "data/那覇市/民泊/整形済み/20261217_那覇市_民泊_normalized.csv",
+    "normalized_paths": [
+      "data/那覇市/民泊/整形済み/20261217_那覇市_民泊_normalized.csv"
+    ],
+    "source_path": "data/那覇市/民泊/元データ/20261217_r0809minpaku.xlsx",
+    "source_date": "2026/09/04"
+  },
+  {
+    "自治体コード": "472018_旅",
+    "自治体名": "那覇市",
+    "種別": "旅館業",
+    "status": "OK",
+    "detail": "796件 / 前回から変化なし / ",
+    "row_count": 796,
+    "normalized_path": "data/那覇市/旅館業/整形済み/20261217_那覇市_旅館業_旅館ホテル等_normalized.csv (旅館・ホテル等 607件) / data/那覇市/旅館業/整形済み/20261217_那覇市_旅館業_簡易宿所_normalized.csv (簡易宿所 189件)",
+    "normalized_paths": [
+      "data/那覇市/旅館業/整形済み/20261217_那覇市_旅館業_旅館ホテル等_normalized.csv",
+      "data/那覇市/旅館業/整形済み/20261217_那覇市_旅館業_簡易宿所_normalized.csv"
+    ],
+    "source_path": "data/那覇市/旅館業/元データ/20261217_r080904ryokan.xlsx",
+    "source_date": "2026/09/04"
+  }
+]

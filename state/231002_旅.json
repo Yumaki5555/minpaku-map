@@ -1,12 +1,12 @@
 {
-  "row_count": 958,
-  "date": "20261214",
+  "row_count": 959,
+  "date": "20261217",
   "header": [
     "施設名称",
     "施設所在地"
   ],
-  "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/015/513/ryokan_r081130.xls",
+  "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/015/513/ryokan_r081130ver2.xls",
   "normalized_files": [
-    "data/名古屋市/旅館業/整形済み/20261214_名古屋市_旅館業_normalized.csv"
+    "data/名古屋市/旅館業/整形済み/20261217_名古屋市_旅館業_normalized.csv"
   ]
 }

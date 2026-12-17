@@ -1,6 +1,6 @@
 {
   "row_count": 207,
-  "date": "20261214",
+  "date": "20261217",
   "header": [
     "No",
     "施設名称",
@@ -13,6 +13,6 @@
   ],
   "source_url": "https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/26dda8948cf1477ca6b3723b1c64a0e8/minpaku_list_ryokan.pdf",
   "normalized_files": [
-    "data/渋谷区/旅館業/整形済み/20261214_渋谷区_旅館業_normalized.csv"
+    "data/渋谷区/旅館業/整形済み/20261217_渋谷区_旅館業_normalized.csv"
   ]
 }

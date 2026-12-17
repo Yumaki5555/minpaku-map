@@ -1,6 +1,6 @@
 {
   "row_count": 51,
-  "date": "20261214",
+  "date": "20261217",
   "header": [
     "No",
     "届出住宅の住所",
@@ -9,6 +9,6 @@
   ],
   "source_url": "https://www.city.koto.lg.jp/260403/fukushi/ese/kankyo/documents/202611minpaku_list.pdf",
   "normalized_files": [
-    "data/江東区/民泊/整形済み/20261214_江東区_民泊_normalized.csv"
+    "data/江東区/民泊/整形済み/20261217_江東区_民泊_normalized.csv"
   ]
 }
