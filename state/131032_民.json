@@ -1,6 +1,6 @@
 {
-  "row_count": 1080,
-  "date": "20261217",
+  "row_count": 1173,
+  "date": "20261221",
   "header": [
     "No",
     "届出年月日",
@@ -13,8 +13,8 @@
     "【家主居住\n型の別】",
     "【制限区\n域の別】"
   ],
-  "source_url": "https://www.city.minato.tokyo.jp/documents/84144/2026110502.pdf",
+  "source_url": "https://www.city.minato.tokyo.jp/documents/84144/2026121102.pdf",
   "normalized_files": [
-    "data/港区/民泊/整形済み/20261217_港区_民泊_normalized.csv"
+    "data/港区/民泊/整形済み/20261221_港区_民泊_normalized.csv"
   ]
 }
