@@ -1,6 +1,6 @@
 {
   "row_count": 1173,
-  "date": "20261224",
+  "date": "20261228",
   "header": [
     "No",
     "届出年月日",
@@ -15,6 +15,6 @@
   ],
   "source_url": "https://www.city.minato.tokyo.jp/documents/84144/2026121102.pdf",
   "normalized_files": [
-    "data/港区/民泊/整形済み/20261224_港区_民泊_normalized.csv"
+    "data/港区/民泊/整形済み/20261228_港区_民泊_normalized.csv"
   ]
 }
